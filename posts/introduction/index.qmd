@@ -5,6 +5,7 @@ categories: [introduction]
 description: "Why this site exists — and what you will find here."
 image: "../images/field.jpeg"
 lang: en
+draft: true  # retiré le 2026-12-03 : billet générique, hors du recentrage CPTAQ
 ---
 
 ## Why this site exists

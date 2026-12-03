@@ -3,6 +3,8 @@ project:
 website:
   site-url: "https://johaniefournieragr.ca"
   title: "Johanie Fournier, agr., M.Sc."
+  description: "Johanie Fournier, agronome : avis de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ (zone agricole, LPTAA). Agronomist: agricultural potential opinions and CPTAQ applications."
+  open-graph: true
   google-analytics: "G-70F98RH221"
   navbar:
     background: primary
@@ -17,7 +19,7 @@ website:
       - text: Contact
         href: https://tally.so/r/gDZMrJ
     right:
-      - text: Blog
+      - text: CPTAQ Articles
         href: blog.qmd
       - icon: globe
         menu:

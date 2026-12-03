@@ -3,35 +3,34 @@ title: "Nouveau service de mandataire pour vos dossiers CPTAQ"
 author: "Johanie Fournier, agr., M.Sc."
 date: "2026-12-05"
 categories: [cptaq]
-description: "Diagnostic, montage du dossier, dépôt et représentation jusqu'à la décision : GeoAgro lance un service de mandataire CPTAQ."
+description: "Avis de potentiel agricole, montage du dossier, dépôt et représentation jusqu'à la décision : j'offre maintenant un service de mandataire pour les demandes à la CPTAQ."
+image: "../images/lancement-service-mandataire_etapes.png"
 lang: fr
-draft: true
+draft: true  # prêt à publier : attendre la confirmation de Johanie (date à ajuster le jour de la publication)
 ---
 
-<!-- NE PAS PUBLIER AVANT LA FIN DE LA FORMATION LPTAA (Cécile Demers, novembre 2026). Ce post annonce le volet mandataire, qui n'est ni offert ni mentionné publiquement avant cette date. -->
+## Un deuxième volet à ma pratique
 
-## Un an de préparation, un nouveau volet
-
-Depuis quelques mois, GeoAgro accompagne des propriétaires, promoteurs, notaires et municipalités avec un diagnostic de potentiel agricole pour leurs dossiers CPTAQ. Ce volet reste actif et continue. Un deuxième volet s'ajoute maintenant : l'accompagnement complet d'un dossier d'aliénation, du diagnostic jusqu'à la décision de la Commission.
+J'offre déjà un avis de potentiel agricole, signé à titre d'agronome, pour les propriétaires, promoteurs, notaires et municipalités qui préparent une demande à la CPTAQ. Ce volet continue. Un deuxième s'ajoute maintenant : l'accompagnement complet d'une demande d'aliénation, de l'avis de potentiel agricole jusqu'à la décision de la Commission.
 
 ![](../images/lancement-service-mandataire_etapes.png)
 
 ## Pourquoi ce service, et pourquoi maintenant
 
-Dans [l'analyse de plus d'une centaine de décisions rendues par la CPTAQ](../133-decisions-cptaq/index.qmd), un pattern net ressort : la majorité des dossiers d'aliénation sont préparés sans accompagnement professionnel, technique ou juridique. Beaucoup de propriétaires et de producteurs naviguent seuls un processus qui demande pourtant une preuve rigoureuse pour aboutir. Ce nouveau service répond directement à ce vide, avec une formation complétée sur le cheminement concret d'une demande à la CPTAQ, en plus de l'expertise agronomique déjà développée.
+Dans [l'analyse de plus d'une centaine de décisions rendues par la CPTAQ](../133-decisions-cptaq/index.qmd), un constat ressort nettement : la majorité des dossiers d'aliénation sont préparés sans accompagnement professionnel, technique ou juridique. Beaucoup de propriétaires et de producteurs mènent seuls un processus qui demande pourtant une preuve rigoureuse. Ce service répond directement à ce manque. Il s'appuie sur une formation complétée sur la LPTAA et le cheminement concret d'une demande à la CPTAQ, en plus de mon expertise agronomique.
 
 ## Ce que couvre ce service
 
-Le diagnostic de potentiel agricole, la préparation et le dépôt formel de la demande, le rôle de point de contact avec la Commission pendant tout le traitement du dossier, et la représentation lors des échanges avec la Commission jusqu'à la décision.
+L'avis de potentiel agricole, la préparation et le dépôt formel de la demande, le rôle de point de contact avec la Commission pendant tout le traitement du dossier, et la représentation lors des échanges avec la Commission jusqu'à la décision.
 
 ## Ce qu'il ne couvre pas
 
-Les critères qui relèvent d'autres expertises, comme la conformité au zonage municipal ou la disponibilité d'espaces alternatifs hors zone agricole, restent hors du champ de ce service, et continuent de relever de l'urbaniste ou du notaire au dossier, selon le cas.
+Les critères qui relèvent d'autres expertises, comme la conformité au zonage municipal ou la disponibilité d'espaces appropriés hors de la zone agricole, restent hors du champ de ce service, tout comme les avis juridiques. Ils continuent de relever de l'urbaniste, de l'avocat ou du notaire au dossier, selon le cas.
 
 ## Pour qui
 
-Les propriétaires et producteurs qui préfèrent confier l'ensemble du processus à quelqu'un en qui ils ont confiance, plutôt que de gérer eux-mêmes les échanges avec la Commission.
+Les propriétaires et producteurs qui préfèrent confier l'ensemble du processus à une professionnelle en qui ils ont confiance, plutôt que de gérer eux-mêmes les échanges avec la Commission.
 
 ------------------------------------------------------------------------
 
-*Pour discuter d'un dossier précis, écrivez-moi directement.*
+*Pour discuter d'un dossier précis, [écrivez-moi](https://tally.so/r/gDZMrJ) ou consultez [mes services](/fr/services.html).*
