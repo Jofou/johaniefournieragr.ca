@@ -5,7 +5,7 @@ date: "2026-08-25"
 categories: [cptaq]
 description: "A read of 133 CPTAQ subdivision decisions shows one pattern: numbered economic proof beats the mere presence of the right criteria."
 lang: en
-draft: true
+draft: true  # ready to publish: wait for Johanie's confirmation (adjust the date on publication day)
 ---
 
 ## A simple question, rarely answered directly
@@ -35,3 +35,5 @@ That finding is what led to launching a [full-service mandate for subdivision fi
 ------------------------------------------------------------------------
 
 *Analysis based on a sample of 133 decisions rendered in four MRCs (Chaudière-Appalaches and Montérégie), mostly subdivision cases. Every file deserves an assessment suited to its own situation.*
+
+*Preparing a CPTAQ application? [See my services](/services.html).*

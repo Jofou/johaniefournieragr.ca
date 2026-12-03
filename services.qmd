@@ -1,5 +1,6 @@
 ---
 title: "My Services"
+description: "Signed agricultural potential opinions and full-service representation for CPTAQ applications, by Johanie Fournier, agronomist."
 css: services-styles-addition.css
 toc: false
 include-in-header:
@@ -9,77 +10,66 @@ include-in-header:
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 ---
 
-:::::::::::: svc-page
+:::::::::::::: svc-page
 ::: svc-hero
-[Professional services]{.svc-eyebrow}
+[Agricultural zone and CPTAQ]{.svc-eyebrow}
 
 # My services
 
-Agronomist, member of the Ordre des agronomes du Québec. 15 years of experience in agri-environmental work and agricultural regulation in Quebec.
+Agronomist, member of the Ordre des agronomes du Québec. 15 years of experience in agri-environmental work and agricultural regulation in Quebec. My practice is dedicated to the agricultural zone and to applications before the Commission de protection du territoire agricole du Québec (CPTAQ).
 :::
 
 ::: svc-toc
-[Agricultural potential and CPTAQ applications](#cptaq)
+[Service 1 — Agricultural potential opinion](#avis)
 
-[Soil health diagnostic](#diagnostic)
+[Service 2 — CPTAQ representation](#mandataire)
 
-[PAEF and PAA](#paef)
+[What is not included](#exclusions)
 
-[Let's talk about your project](#contact)
+[Let's talk about your file](#contact)
 :::
 
-:::: {#cptaq .svc-service}
+:::: {#avis .svc-service}
 <img src="/images/services/icon-cptaq.png" class="svc-icon"/>
 
-## Agricultural potential and CPTAQ applications
+## Service 1 — Signed agricultural potential opinion
 
-An application to the Commission de protection du territoire agricole du Québec (CPTAQ) — subdivision or transfer of agricultural land — rests largely on the agricultural potential of the lot in question. I establish a signed agronomic diagnostic, based on LiDAR, Sentinel-2, and IRDA pedological data, ready to be filed as part of your application.
+A CPTAQ application (transfer, subdivision, or use for purposes other than agriculture) rests largely on the agricultural potential of the lot in question and of neighbouring lots, the first criteria the Commission examines. I write a professional opinion, signed as an agronomist, documenting that potential for your lot. My analysis draws in particular on available soil (IRDA), LiDAR, and satellite (Sentinel-2) data. The opinion is prepared for your specific application and can be filed with it.
 
 ::: svc-who
-[Who this is for]{.svc-who-label} landowners, developers, notaries, lawyers, municipalities, and MRCs preparing a CPTAQ application.
+[Who it's for]{.svc-who-label} landowners, developers, notaries, lawyers, municipalities, and MRCs preparing a CPTAQ application.
+:::
+
+[Please note: an automated land diagnostic report, produced from data without professional analysis specific to your application, is an information document. It is not a CPTAQ filing document. The opinion described here is a separate professional document, written and signed for your file.]{.svc-note}
+::::
+
+:::: {#mandataire .svc-service}
+## Service 2 — Representation for your CPTAQ application
+
+For those who prefer to hand off the whole process, I handle the application from start to finish: the agricultural potential opinion, building the file, formal filing with the CPTAQ, acting as the point of contact with the Commission during its review, and representation in exchanges with the Commission through to the decision.
+
+::: svc-who
+[Who it's for]{.svc-who-label} landowners and farmers who would rather not manage exchanges with the Commission themselves.
 :::
 ::::
 
-:::: {#diagnostic .svc-service}
-<img src="/images/services/icon-diagnostic.png" class="svc-icon"/>
+:::: {#exclusions .svc-service}
+## What is not included
 
-## Soil health diagnostic
+Some parts of an application fall under other professionals. I don't handle them, but I work with the person responsible when needed:
 
-A soil health assessment combining targeted soil sampling (0–20 cm), laboratory analysis of physical, chemical, and biological indicators, and a Quebec-calibrated scoring model (Gauthier et al., 2023). LiDAR and satellite data guide the choice of sampling zones and support the interpretation of within-field variability, a complementary approach to the published model.
-This diagnostic does not include a full pedological soil profile (horizon-by-horizon description in a pit).
+- **compliance with municipal regulations (zoning)**, handled by the municipality or the urban planner;
+- **legal advice**, handled by the lawyer or notary on file;
+- **the search for appropriate available sites outside the agricultural zone**, handled by the urban planner or the MRC.
 
-::: svc-who
-[Who this is for]{.svc-who-label} Farmers in active operation
-:::
-
-[Potentially eligible for financial support under the Programme services-conseils]{.svc-funding-note}
+The decision belongs to the Commission: no support service can guarantee its outcome.
 ::::
 
-:::: {#paef .svc-service}
-<img src="/images/services/icon-paef.png" class="svc-icon"/>
+::: {#contact .svc-closing}
+## Let's talk about your file
 
-## PAEF and PAA
-
-Agri-environmental fertilization plan (PAEF) and agri-environmental support plan (PAA) — two services I practiced for several years before specializing in geospatial data.
-
-::: svc-who
-[Who this is for]{.svc-who-label} Farmers in active operation
-:::
-
-[Potentially eligible for financial support under the Programme services-conseils]{.svc-funding-note}
-::::
-
-::: svc-closing
-## Let's talk about your project
-
-Every file starts with a short description of your situation — I'll get back to you with next steps.
+Every file starts with a short description of your situation. I'll get back to you with the next steps.
 
 [Write to me](https://tally.so/r/gDZMrJ){.svc-cta-btn}
 :::
-::::::::::::
-
----
-
-### Reference
-
-Gauthier, M., Hogue, R., D'Astous-Pagé, J., Champagne, M., Halde, C. (2023). Developing scoring functions based on soil texture to assess agricultural soil health in Quebec. *Canadian Journal of Soil Science*. https://doi.org/10.1139/CJSS-2022-0116
+::::::::::::::

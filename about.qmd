@@ -18,19 +18,21 @@ about:
       href: https://www.facebook.com/johanie.fournier.592006/
 ---
 
-I am an agronomist and member of the Ordre des agronomes du Québec with 15 years of experience in agricultural data analysis. My work sits at the intersection of field agronomy and quantitative analysis — two ways of reading the same landscape.
+I am an agronomist, member of the Ordre des agronomes du Québec, and I support landowners, developers, and professionals with their applications to the Commission de protection du territoire agricole du Québec (CPTAQ): signed agricultural potential opinions and, for those who prefer, full handling of the file as their representative.
 
 **Background**
 
-I started my career in swine production at Génétiporc, where I managed performance monitoring across farrowing, nursery, and finishing stages: data collection, gap identification, and genetic project coordination. At Logiag, as the agronomist responsible for a swine integrator, I added a regulatory and field dimension — PAEF development, phosphorus balances, farm visits, and soil sampling. I later shifted toward large-scale data analysis, including modelling soil organic carbon in agricultural fields.
+At Logiag, as the agronomist responsible for a swine integrator, I worked at the heart of agri-environmental regulation: PAEF development, phosphorus balances, farm visits, and soil sampling. I then spent several years on large-scale agri-environmental data analysis, including modelling soil organic carbon in agricultural fields. I now apply this combined regulatory and analytical experience to the agricultural potential of a lot.
 
-I hold a M.Sc. in Animal Science from University Laval focused on reducing phosphorus excretion in rainbow trout, and I have recently worked as a research professional modelling phosphorus dynamics in freshwater aquaculture systems.
+I started my career in swine production at Génétiporc, and I hold an M.Sc. in Animal Science from Université Laval.
+
+**Agricultural zone and CPTAQ**
+
+I analyzed 133 decisions issued by the CPTAQ in four MRCs in Chaudière-Appalaches and Montérégie, mostly transfer files, to understand what separates an accepted file from a refused one. I also completed training on the Act respecting the preservation of agricultural land and agricultural activities (LPTAA) and on how an application to the Commission actually unfolds, which allows me to act as a representative.
 
 **Today**
 
-I work independently on agri-environmental data analysis mandates and I am developing GeoAgro — a geospatial diagnostic tool for agricultural land, combining agronomic and environmental data.
-
-This site is a space to share my approach to agronomy: rigorous, data-grounded, and always oriented toward concrete decisions in the field.
+I work independently. This site presents my [services](services.html) and articles on the agricultural zone, the LPTAA, and CPTAQ decisions.
 
 For professional inquiries: [contact form](https://tally.so/r/gDZMrJ)
 

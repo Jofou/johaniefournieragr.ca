@@ -5,7 +5,7 @@ date: "2026-09-22"
 categories: [droits-acquis]
 description: "Un droit acquis sur une terre en zone agricole protège un usage précis, pas un droit général à faire ce qu'on veut du lot."
 lang: fr
-draft: true
+draft: true  # prêt à publier : attendre la confirmation de Johanie (date à ajuster le jour de la publication)
 ---
 
 ## Un droit acquis, ce n'est pas un passe-droit
@@ -33,3 +33,5 @@ Un acheteur qui prévoit maintenir, agrandir, ou reprendre un usage particulier 
 ------------------------------------------------------------------------
 
 *Ce contenu est informatif et général — chaque terrain mérite une évaluation propre à sa situation.*
+
+*Vous préparez une demande à la CPTAQ? [Voir mes services](/fr/services.html).*

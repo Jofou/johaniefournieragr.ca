@@ -6,6 +6,7 @@ lang: "en"
 categories: [news]
 description: "The beginning of a great adventure!"
 image: "../images/welcome-thumbnail.jpg"
+draft: true  # retiré le 2026-12-03 : billet générique, hors du recentrage CPTAQ
 ---
 
 This is the first post on my blog. Welcome to the journey.

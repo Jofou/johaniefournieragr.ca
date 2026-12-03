@@ -5,6 +5,7 @@ date: "2026-02-16"
 lang: "fr"
 categories: [news]
 description: "Le début d'une grande aventure!"
+draft: true  # retiré le 2026-12-03 : billet générique, hors du recentrage CPTAQ
 ---
 
 C'est la première publication de mon blog. Bienvenue dans cette aventure!

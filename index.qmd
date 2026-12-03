@@ -1,6 +1,7 @@
 ---
 title: "Johanie Fournier, agr., M.Sc."
-subtitle: "Agricultural data analysis for clearer, more grounded decisions."
+subtitle: "Agronomist: agricultural potential and CPTAQ applications."
+description: "Johanie Fournier, agronomist: signed agricultural potential opinions and representation for CPTAQ applications (Quebec agricultural zone, LPTAA)."
 page-layout: full
 lang: en
 format:
@@ -19,41 +20,40 @@ listing:
 ---
 
 ::: hero
-<span class="hero-eyebrow">Agricultural Data Analysis</span>
+<span class="hero-eyebrow">Agricultural zone and CPTAQ</span>
 
-Agriculture is navigating growing complexity. This site is a space for analysis and reflection on agri-environmental issues, agricultural data interpretation, and structured approaches to decision-making.
+Preparing an application to the Commission de protection du territoire agricole du Québec? I support landowners, developers, and professionals with a signed agricultural potential opinion, or by handling the entire file as your representative.
 :::
 
 :::::: {.grid .g-4}
 ::: {.g-col-12 .g-col-md-4}
-### Agro-environment
+### Agricultural potential
 
-Soil management, drainage, within-field variability, and adaptation to changing climatic conditions.
+A signed agronomic opinion on the agricultural potential of your lot and neighbouring lots, at the heart of the criteria the CPTAQ applies.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### Data analysis
+### CPTAQ applications
 
-Interpretation methods, information organization, and critical reading of results.
+Transfer, subdivision, use for purposes other than agriculture: building, filing, and following the file through to the decision.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### Decision support
+### Understanding the rules
 
-Analytical approaches to inform agronomic decisions at the field scale.
+The LPTAA, acquired rights, Commission decisions: articles to know what to expect before filing an application.
 :::
 ::::::
 
-## Looking for professional support?
+## A CPTAQ file?
 
-I offer consulting services in agricultural potential assessment, 
-CPTAQ files, and agri-environmental compliance.
+Describe your situation and I'll tell you the next steps.
 
 [See my services](/services.html)
 
-## Recent articles
+## CPTAQ articles
 
-The opinions expressed on this site are personal. For any professional inquiry, you can reach me [**here**](https://tally.so/r/gDZMrJ).
+These articles are general and for information only; every file deserves an assessment specific to its situation. For any professional inquiry, you can reach me [**here**](https://tally.so/r/gDZMrJ).
 
 ::: {#sample-listings}
 :::
