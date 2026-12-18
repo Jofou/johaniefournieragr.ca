@@ -5,7 +5,7 @@ date: "2026-08-04"
 categories: [cptaq]
 description: "Buying farmland in Quebec's green zone? Here are the 14 legal criteria the CPTAQ applies before approving a non-agricultural use."
 lang: en
-draft: true
+draft: true  # ready to publish: wait for Johanie's confirmation (adjust the date on publication day)
 ---
 
 ## The green zone isn't a wall
@@ -30,12 +30,14 @@ Several criteria then widen the lens beyond the lot itself: the consequences on 
 
 Other criteria look at the broader picture: the effect on the sustainable development of the territory, the socio-economic conditions needed for the vitality of a struggling community, the MRC's agricultural zone development plan, the effects of an agrotourism project on the viability of the farm operation, the vitality of the agricultural territory, and compliance with the MRC's land use and development plan. Together, these criteria mean that a decision on a single lot also accounts for what it means for agriculture across the region as a whole.
 
-## What this means for a buyer
+## What this means for your application
 
-These 14 criteria don't change from one application to the next. This isn't a broad impression or a sliding-scale judgment call — it's a fixed grid, applied consistently, with the Commission weighing whichever criteria are relevant to each file. Knowing them before making an offer helps a buyer read what a piece of land in the green zone actually allows, and what stays out of reach without going through a formal application for authorization.
+These 14 criteria don't change from one application to the next. This isn't a broad impression or a sliding-scale judgment call — it's a fixed grid, applied consistently, with the Commission weighing whichever criteria are relevant to each file. For a landowner preparing an application, or a buyer assessing land before making an offer, knowing them helps read what a piece of land in the green zone actually allows, and what stays out of reach without going through a formal application for authorization.
 
 Two related nuances are worth reading on their own: what [acquired rights](../droits-acquis-zone-agricole/index.qmd) actually protect, and what [a read of real CPTAQ decisions](../133-decisions-cptaq/index.qmd) reveals about what separates an approved file from a rejected one.
 
 ------------------------------------------------------------------------
 
 *This content is general and informational — every property deserves an assessment suited to its own situation.*
+
+*Preparing a CPTAQ application? [See my services](/services.html).*

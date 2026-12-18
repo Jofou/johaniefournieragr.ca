@@ -1,6 +1,7 @@
 ---
 title: "Johanie Fournier, agr., M.Sc."
-subtitle: "Analyse et compréhension des données agricoles au service de décisions plus éclairées."
+subtitle: "Agronome : potentiel agricole et demandes à la CPTAQ."
+description: "Johanie Fournier, agronome : avis de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ (zone agricole, LPTAA)."
 page-layout: full
 format:
   html:
@@ -18,41 +19,40 @@ listing:
 ---
 
 ::: hero
-<span class="hero-eyebrow">Analyse de données agricoles</span>
+<span class="hero-eyebrow">Zone agricole et CPTAQ</span>
 
-L'agriculture évolue dans un contexte de complexité croissante. Ce site propose un espace d'analyse et de réflexion consacré à l'agroenvironnement, à l'interprétation des données agricoles et aux approches structurées de la prise de décision.
+Vous préparez une demande à la Commission de protection du territoire agricole du Québec? J'accompagne propriétaires, promoteurs et professionnels avec un avis de potentiel agricole signé, ou en prenant en charge l'ensemble du dossier à titre de mandataire.
 :::
 
 :::::: {.grid .g-4}
 ::: {.g-col-12 .g-col-md-4}
-### Agro-environnement
+### Potentiel agricole
 
-Gestion des sols, drainage, variabilité intra-parcellaire et adaptation aux conditions climatiques.
+Un avis agronomique signé sur le potentiel agricole de votre lot et des lots avoisinants, au cœur des critères qu'applique la CPTAQ.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### Analyse et structuration des données
+### Demandes à la CPTAQ
 
-Méthodes d'interprétation, organisation de l'information et lecture critique des résultats.
+Aliénation, lotissement, utilisation à une fin autre que l'agriculture : montage, dépôt et suivi du dossier jusqu'à la décision.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### Aide à la décision
+### Comprendre les règles
 
-Approches analytiques visant à éclairer les choix agronomiques à l'échelle du champ.
+LPTAA, droits acquis, décisions de la Commission : des articles pour savoir à quoi s'attendre avant de déposer une demande.
 :::
 ::::::
 
-## Besoin d'un accompagnement professionnel?
+## Un dossier à la CPTAQ?
 
-J'offre des services-conseils en évaluation du potentiel agricole, 
-dossiers CPTAQ et conformité agroenvironnementale.
+Décrivez-moi votre situation : je vous indique les prochaines étapes.
 
 [Voir mes services](/fr/services.html)
 
-## Articles récents
+## Articles CPTAQ
 
-Les opinions exprimées sur ce site sont personnelles. Pour tout échange professionnel, vous pouvez me contacter [**ici**](https://tally.so/r/gDZMrJ).
+Ces articles sont informatifs et généraux ; chaque dossier mérite une évaluation propre à sa situation. Pour un échange professionnel, vous pouvez me contacter [**ici**](https://tally.so/r/gDZMrJ).
 
 ::: {#sample-listings}
 :::

@@ -191,7 +191,7 @@ body:has(.svc-page){
   text-transform:uppercase;
   color: var(--svc-ochre);
 }
-.svc-funding-note{
+.svc-funding-note, .svc-note{
   display:inline-block;
   margin-top:12px;
   font-size:0.82rem;

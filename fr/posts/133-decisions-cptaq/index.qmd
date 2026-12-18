@@ -5,7 +5,7 @@ date: "2026-08-25"
 categories: [cptaq]
 description: "Analyse de 133 décisions d'aliénation de la CPTAQ : la preuve économique chiffrée du projet pèse plus que la présence des bons critères."
 lang: fr
-draft: true
+draft: true  # prêt à publier : attendre la confirmation de Johanie (date à ajuster le jour de la publication)
 ---
 
 ## Une question simple, jamais vraiment répondue
@@ -35,3 +35,5 @@ C'est ce constat qui a motivé le lancement d'un [service de mandataire pour les
 ------------------------------------------------------------------------
 
 *Analyse basée sur un échantillon de 133 décisions rendues dans quatre MRC (Chaudière-Appalaches et Montérégie), majoritairement des dossiers d'aliénation. Chaque dossier mérite une évaluation propre à sa situation.*
+
+*Vous préparez une demande à la CPTAQ? [Voir mes services](/fr/services.html).*

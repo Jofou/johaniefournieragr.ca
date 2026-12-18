@@ -17,19 +17,21 @@ about:
       href: https://www.facebook.com/johanie.fournier.592006/
 ---
 
-Agronome membre de l’Ordre des agronomes du Québec avec 15 ans d’expérience en analyse de données agricoles. Mon travail se situe à l’intersection de l’agronomie de terrain et de l’analyse quantitative — deux façons de lire le même territoire.
+Agronome membre de l'Ordre des agronomes du Québec, j'accompagne propriétaires, promoteurs et professionnels dans leurs demandes à la Commission de protection du territoire agricole du Québec (CPTAQ) : avis de potentiel agricole signé et, pour ceux qui le souhaitent, prise en charge complète du dossier à titre de mandataire.
 
 **Parcours**
 
-J’ai débuté ma carrière en production porcine chez Génétiporc, où j’ai assuré le suivi de performance sur les stades maternité, pouponnière et engraissement : collecte de données, identification des écarts, coordination des suivis génétiques. Chez Logiag, à titre d’agronome responsable pour un intégrateur porcin, j’ai ajouté une dimension réglementaire et terrain — élaboration des PAEF, bilans phosphore, visites à la ferme et échantillonnages de sol. J’ai ensuite pivoté vers l’analyse de données à grande échelle, incluant la modélisation de la teneur en carbone dans les sols agricoles.
+Chez Logiag, à titre d'agronome responsable pour un intégrateur porcin, j'ai travaillé au cœur de la réglementation agroenvironnementale : élaboration des PAEF, bilans phosphore, visites à la ferme et échantillonnages de sol. J'ai ensuite consacré plusieurs années à l'analyse de données agroenvironnementales à grande échelle, dont la modélisation du carbone dans les sols agricoles. C'est cette double expérience, réglementaire et analytique, que j'applique aujourd'hui au potentiel agricole d'un lot.
 
-En parallèle, j’ai complété une maîtrise en sciences animales à l’Université Laval axée sur la réduction des rejets de phosphore chez la truite arc-en-ciel, et j’ai récemment travaillé comme professionnelle de recherche en modélisation des rejets de phosphore en aquaculture d’eau douce.
+Auparavant, j'ai débuté en production porcine chez Génétiporc, et je détiens une maîtrise en sciences animales de l'Université Laval.
 
-**Aujourd’hui**
+**Zone agricole et CPTAQ**
 
-Je travaille de façon indépendante sur des mandats d'analyse de données agri-environnementales et je développe GeoAgro — un outil de diagnostic géospatial pour les terres agricoles, combinant données agronomiques et environnementales.
+J'ai analysé 133 décisions rendues par la CPTAQ dans quatre MRC de Chaudière-Appalaches et de la Montérégie, principalement des dossiers d'aliénation, pour comprendre ce qui distingue un dossier accepté d'un dossier refusé. J'ai aussi complété une formation sur la Loi sur la protection du territoire et des activités agricoles (LPTAA) et sur le cheminement concret d'une demande à la Commission, ce qui me permet d'agir comme mandataire.
 
-Ce site est un espace pour partager ma façon de voir l’agronomie : rigoureuse, ancrée dans les données, et toujours orientée vers des décisions concrètes sur le terrain.
+**Aujourd'hui**
+
+Je travaille de façon indépendante. Ce site présente mes [services](services.html) et des articles sur la zone agricole, la LPTAA et les décisions de la CPTAQ.
 
 Pour toute demande professionnelle : [formulaire de contact](https://tally.so/r/gDZMrJ)
 

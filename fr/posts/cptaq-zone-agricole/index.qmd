@@ -5,7 +5,7 @@ date: "2026-08-04"
 categories: [cptaq]
 description: "Terre en zone verte : la CPTAQ applique 14 critères précis avant d'autoriser un usage non agricole. Voici lesquels comptent le plus."
 lang: fr
-draft: true
+draft: true  # prêt à publier : attendre la confirmation de Johanie (date à ajuster le jour de la publication)
 ---
 
 ## Une terre en zone verte, ce n'est pas un mur
@@ -30,12 +30,14 @@ Plusieurs critères élargissent ensuite le regard au-delà du lot visé : les c
 
 D'autres critères regardent le contexte plus large : l'effet sur le développement durable du territoire, les conditions socio-économiques nécessaires à la vitalité d'une collectivité lorsque celle-ci est faible, le plan de développement de la zone agricole de la MRC, les effets d'un projet agrotouristique sur la viabilité de l'exploitation, le dynamisme du territoire agricole, et la conformité au schéma d'aménagement de la MRC. Ensemble, ces critères font en sorte qu'une décision sur un lot précis tient aussi compte de ce qu'elle signifie pour l'agriculture de la région dans son ensemble.
 
-## Ce que ça change pour un acheteur
+## Ce que ça change pour votre demande
 
-Ces 14 critères sont toujours les mêmes, peu importe la demande. Ce n'est pas un jugement d'ensemble ni une évaluation à géométrie variable — c'est une grille fixe, appliquée de façon constante, la Commission retenant les critères pertinents selon chaque dossier. Pour un acheteur, les connaître avant de faire une offre permet de mieux lire ce qu'une terre en zone verte permet vraiment, et ce qui reste hors de portée sans passer par une demande d'autorisation formelle.
+Ces 14 critères sont toujours les mêmes, peu importe la demande. Ce n'est pas un jugement d'ensemble ni une évaluation à géométrie variable — c'est une grille fixe, appliquée de façon constante, la Commission retenant les critères pertinents selon chaque dossier. Pour un propriétaire qui prépare une demande, ou un acheteur qui évalue une terre avant de faire une offre, les connaître permet de mieux lire ce qu'une terre en zone verte permet vraiment, et ce qui reste hors de portée sans passer par une demande d'autorisation formelle.
 
 Deux nuances valent la peine d'être approfondies séparément : ce que [les droits acquis](../droits-acquis-zone-agricole/index.qmd) protègent réellement, et ce que [la lecture de décisions réelles de la CPTAQ](../133-decisions-cptaq/index.qmd) révèle sur ce qui distingue un dossier accepté d'un dossier refusé.
 
 ------------------------------------------------------------------------
 
 *Ce contenu est informatif et général — chaque terrain mérite une évaluation propre à sa situation.*
+
+*Vous préparez une demande à la CPTAQ? [Voir mes services](/fr/services.html).*

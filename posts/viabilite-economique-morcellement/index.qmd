@@ -5,7 +5,7 @@ date: "2026-09-15"
 categories: [cptaq]
 description: "Two subdivision applications, similar context. What separates the approved file from the rejected one reveals what the CPTAQ expects."
 lang: en
-draft: true
+draft: true  # ready to publish: wait for Johanie's confirmation (adjust the date on publication day)
 ---
 
 ## Lot size isn't always the deciding factor
@@ -33,3 +33,5 @@ Before asking "is my lot size sufficient," the question to ask is "can I demonst
 ------------------------------------------------------------------------
 
 *Analysis based on a reading of actual CPTAQ decisions. Every file deserves an assessment suited to its own situation — the comparisons presented here are general in nature.*
+
+*Preparing a CPTAQ application? [See my services](/services.html).*

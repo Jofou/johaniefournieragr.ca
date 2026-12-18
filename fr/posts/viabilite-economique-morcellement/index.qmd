@@ -5,7 +5,7 @@ date: "2026-09-15"
 categories: [cptaq]
 description: "Deux demandes de morcellement, même contexte agricole. Ce qui distingue le dossier accepté du refusé révèle ce que la CPTAQ attend."
 lang: fr
-draft: true
+draft: true  # prêt à publier : attendre la confirmation de Johanie (date à ajuster le jour de la publication)
 ---
 
 ## La superficie n'est pas toujours le critère qui tranche
@@ -33,3 +33,5 @@ Avant de se demander "est-ce que ma superficie est suffisante", la question à s
 ------------------------------------------------------------------------
 
 *Analyse basée sur la lecture de décisions réelles rendues par la CPTAQ. Chaque dossier mérite une évaluation propre à sa situation, les éléments de comparaison présentés ici sont d'ordre général.*
+
+*Vous préparez une demande à la CPTAQ? [Voir mes services](/fr/services.html).*
