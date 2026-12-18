@@ -14,4 +14,4 @@ Thank you. I received your message and will reply to the email address you provi
 
 In the meantime, you can read about my services or the CPTAQ articles.
 
-[See my services](/services.html){.btn .btn-primary} [Read the articles](/blog.html){.btn .btn-outline-secondary}
+[See my services](/services.html){.btn .btn-primary} [Read the articles](/blog.html){.btn .btn-outline-primary}

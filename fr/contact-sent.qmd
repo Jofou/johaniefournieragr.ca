@@ -14,4 +14,4 @@ Merci. J'ai bien reçu votre message et je répondrai à l'adresse courriel indi
 
 En attendant, vous pouvez consulter mes services ou les articles sur la CPTAQ.
 
-[Voir mes services](/fr/services.html){.btn .btn-primary} [Lire les articles](/fr/posts.html){.btn .btn-outline-secondary}
+[Voir mes services](/fr/services.html){.btn .btn-primary} [Lire les articles](/fr/posts.html){.btn .btn-outline-primary}
