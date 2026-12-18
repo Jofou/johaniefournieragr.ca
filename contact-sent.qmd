@@ -1,8 +1,17 @@
 ---
 title: "Message sent"
 toc: false
+title-block-banner: false
 ---
 
-Thank you. I received your message and will reply to the email address you provided.
+::: page-hero
+<span class="hero-eyebrow">Contact</span>
 
-In the meantime, you can read [my services](/services.html) or the [CPTAQ articles](/blog.html).
+# Message sent
+
+Thank you. I received your message and will reply to the email address you provided.
+:::
+
+In the meantime, you can read about my services or the CPTAQ articles.
+
+[See my services](/services.html){.btn .btn-primary} [Read the articles](/blog.html){.btn .btn-outline-secondary}
