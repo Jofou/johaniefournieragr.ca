@@ -1,16 +1,9 @@
 ---
 title: "Contact"
 toc: false
-title-block-banner: false
 ---
 
-::: page-hero
-<span class="hero-eyebrow">Contact</span>
-
-# Let's talk about your file
-
-Describe your situation below. The more precisely you identify the lot and the stage of your file, the fewer exchanges it will take to move forward.
-:::
+To discuss an application to the CPTAQ, describe your situation below. The more precisely you identify the lot and the stage of your file, the fewer exchanges it will take to move forward.
 
 ```{=html}
 <form name="contact" method="POST" action="/contact-sent.html" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
