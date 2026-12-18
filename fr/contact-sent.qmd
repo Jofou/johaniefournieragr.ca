@@ -1,8 +1,17 @@
 ---
 title: "Message envoyé"
 toc: false
+title-block-banner: false
 ---
 
-Merci. J'ai bien reçu votre message et je répondrai à l'adresse courriel indiquée.
+::: page-hero
+<span class="hero-eyebrow">Contact</span>
 
-En attendant, vous pouvez consulter [mes services](/fr/services.html) ou les [articles sur la CPTAQ](/fr/posts.html).
+# Message envoyé
+
+Merci. J'ai bien reçu votre message et je répondrai à l'adresse courriel indiquée.
+:::
+
+En attendant, vous pouvez consulter mes services ou les articles sur la CPTAQ.
+
+[Voir mes services](/fr/services.html){.btn .btn-primary} [Lire les articles](/fr/posts.html){.btn .btn-outline-primary}

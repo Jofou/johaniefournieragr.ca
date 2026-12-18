@@ -1,9 +1,16 @@
 ---
 title: "Contact"
 toc: false
+title-block-banner: false
 ---
 
-Pour discuter d'une demande à la CPTAQ, décrivez votre situation ci-dessous. Plus vous précisez le lot et l'étape du dossier, moins il faudra d'échanges pour avancer.
+::: page-hero
+<span class="hero-eyebrow">Contact</span>
+
+# Parlons de votre dossier
+
+Décrivez votre situation ci-dessous. Plus vous précisez le lot et l'étape du dossier, moins il faudra d'échanges pour avancer.
+:::
 
 ```{=html}
 <form name="contact" method="POST" action="/fr/contact-sent.html" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">

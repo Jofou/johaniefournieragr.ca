@@ -4,3 +4,46 @@
 .contact-form {
   max-width: 640px;
 }
+
+/* Bandeau compact (pages contact et confirmation) : même image et même
+   traitement que le bandeau de l'accueil, en plus bas. */
+body:has(.page-hero) #title-block-header{
+  display:none !important;
+}
+.page-hero{
+  position:relative;
+  min-height:30vh;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  text-align:left;
+  padding: 36px 6vw 32px;
+  margin-bottom: 2.5rem;
+  border-radius: 12px;
+  overflow:hidden;
+  color:#fff;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.78) 92%),
+    url('/images/home/hero-home.jpg') center 55% / cover no-repeat;
+}
+.page-hero .hero-eyebrow{
+  font-family: monospace;
+  font-size:0.75rem;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:#B58900;
+  margin-bottom:14px;
+  display:block;
+}
+.page-hero h1{
+  color:#fff;
+  font-size:clamp(1.8rem, 3.6vw, 2.6rem);
+  margin-bottom:12px;
+}
+.page-hero p{
+  color:rgba(255,255,255,0.88);
+  max-width:56ch;
+  font-size:1.05rem;
+  margin:0;
+}
