@@ -1,0 +1,8 @@
+---
+title: "Message envoyé"
+toc: false
+---
+
+Merci. J'ai bien reçu votre message et je répondrai à l'adresse courriel indiquée.
+
+En attendant, vous pouvez consulter [mes services](/fr/services.html) ou les [articles sur la CPTAQ](/fr/posts.html).

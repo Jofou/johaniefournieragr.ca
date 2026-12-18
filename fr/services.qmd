@@ -70,6 +70,6 @@ La décision appartient à la Commission : aucun accompagnement ne peut en garan
 
 Chaque dossier commence par une brève description de votre situation. Je reviens vers vous avec les prochaines étapes.
 
-[Écrivez-moi](https://tally.so/r/gDZMrJ){.svc-cta-btn}
+[Écrivez-moi](/fr/contact.html){.svc-cta-btn}
 :::
 ::::::::::::::

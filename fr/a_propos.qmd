@@ -33,6 +33,6 @@ J'ai analysé 133 décisions rendues par la CPTAQ dans quatre MRC de Chaudière-
 
 Je travaille de façon indépendante. Ce site présente mes [services](services.html) et des articles sur la zone agricole, la LPTAA et les décisions de la CPTAQ.
 
-Pour toute demande professionnelle : [formulaire de contact](https://tally.so/r/gDZMrJ)
+Pour toute demande professionnelle : [formulaire de contact](/fr/contact.html)
 
 Consultez notre [politique de confidentialité](policy.html) pour savoir comment vos renseignements sont traités.

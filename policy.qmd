@@ -3,17 +3,17 @@ title: "Privacy Policy"
 lang: en
 ---
 
-*Last updated: July 29, 2026*
+*Last updated: December 18, 2026*
 
 ## Who collects your information
 
-This site is operated by Johanie Fournier, agronomist, member of the Ordre des agronomes du Québec (OAQ). For any question regarding this policy or your personal information, you can reach me via the [contact form](https://tally.so/r/gDZMrJ).
+This site is operated by Johanie Fournier, agronomist, member of the Ordre des agronomes du Québec (OAQ). For any question regarding this policy or your personal information, you can reach me via the [contact form](/contact.html).
 
 As the person responsible for the protection of personal information on this site, I am committed to complying with the *Act respecting the protection of personal information in the private sector* (Quebec's Law 25).
 
 ## What information is collected
 
-When you fill out the contact form (hosted by Tally), the following information may be collected: - Name - Email address - Any information you choose to include in your message
+When you fill out the contact form (hosted by Netlify), the following information may be collected: - Name - Email address - Any information you choose to include in your message
 
 This site currently does not use any analytics tools (Google Analytics or similar) nor advertising/tracking cookies.
 
@@ -25,7 +25,7 @@ Your information is never sold, rented, or shared with third parties for commerc
 
 ## Where your information is stored
 
-The contact form is hosted by **Tally** (tally.so), a third-party service. The initial transmission and storage of your information is therefore subject to [Tally's privacy policy](https://tally.so/privacy-policy). Relevant information is subsequently kept by me, as part of the normal management of my professional files.
+The contact form is hosted by **Netlify** (netlify.com), a third-party service that also hosts this site. Its servers may be located outside Quebec. The initial transmission and storage of your information is therefore subject to [Netlify's privacy policy](https://www.netlify.com/privacy/). Relevant information is subsequently kept by me, as part of the normal management of my professional files.
 
 ## Retention period
 
@@ -35,7 +35,7 @@ Your information is kept only as long as necessary to respond to your request an
 
 In accordance with Law 25, you have the right to: - Access the personal information I hold about you - Have inaccurate, incomplete, or outdated information corrected - Withdraw your consent to the collection or use of your information - Request the deletion of your information, subject to my legal retention obligations
 
-To exercise any of these rights, contact me via the [contact form](https://tally.so/r/gDZMrJ) or through the contact details provided on this site.
+To exercise any of these rights, contact me via the [contact form](/contact.html) or through the contact details provided on this site.
 
 ## External links
 

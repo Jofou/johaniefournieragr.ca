@@ -70,6 +70,6 @@ The decision belongs to the Commission: no support service can guarantee its out
 
 Every file starts with a short description of your situation. I'll get back to you with the next steps.
 
-[Write to me](https://tally.so/r/gDZMrJ){.svc-cta-btn}
+[Write to me](/contact.html){.svc-cta-btn}
 :::
 ::::::::::::::

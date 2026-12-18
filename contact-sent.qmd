@@ -1,0 +1,8 @@
+---
+title: "Message sent"
+toc: false
+---
+
+Thank you. I received your message and will reply to the email address you provided.
+
+In the meantime, you can read [my services](/services.html) or the [CPTAQ articles](/blog.html).
