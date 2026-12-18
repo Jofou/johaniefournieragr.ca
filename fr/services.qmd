@@ -40,7 +40,7 @@ Une demande à la CPTAQ (aliénation, lotissement ou utilisation à une fin autr
 [Pour qui]{.svc-who-label} propriétaires, promoteurs, notaires, avocats, municipalités et MRC qui préparent une demande à la CPTAQ.
 :::
 
-[À noter : un rapport automatisé de diagnostic de terre, produit à partir de données sans analyse professionnelle propre à votre demande, est un document d'information. Il ne constitue pas une pièce de dossier CPTAQ. L'avis décrit ici est un document professionnel distinct, rédigé et signé pour votre dossier.]{.svc-note}
+[À noter : chaque avis est préparé à partir de données géospatiales traitées par mes outils d'analyse, puis vérifié, validé et signé par moi à titre d'agronome. Aucun document n'est remis sans cette validation.]{.svc-note}
 ::::
 
 :::: {#mandataire .svc-service}

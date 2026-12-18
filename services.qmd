@@ -40,7 +40,7 @@ A CPTAQ application (transfer, subdivision, or use for purposes other than agric
 [Who it's for]{.svc-who-label} landowners, developers, notaries, lawyers, municipalities, and MRCs preparing a CPTAQ application.
 :::
 
-[Please note: an automated land diagnostic report, produced from data without professional analysis specific to your application, is an information document. It is not a CPTAQ filing document. The opinion described here is a separate professional document, written and signed for your file.]{.svc-note}
+[Please note: every opinion is prepared from geospatial data processed with my analysis tools, then reviewed, validated, and signed by me as an agronomist. No document is released without that validation.]{.svc-note}
 ::::
 
 :::: {#mandataire .svc-service}
