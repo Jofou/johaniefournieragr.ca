@@ -1,0 +1,72 @@
+---
+title: "Contact"
+toc: false
+---
+
+To discuss an application to the CPTAQ, describe your situation below. The more precisely you identify the lot and the stage of your file, the fewer exchanges it will take to move forward.
+
+```{=html}
+<form name="contact" method="POST" action="/contact-sent.html" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+  <input type="hidden" name="form-name" value="contact">
+  <input type="hidden" name="language" value="en">
+  <p hidden><label>Do not fill this field: <input name="bot-field"></label></p>
+
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" id="name" name="name" class="form-control" autocomplete="name" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="email" class="form-label">Email</label>
+    <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="request-type" class="form-label">Type of request</label>
+    <select id="request-type" name="request-type" class="form-select" required>
+      <option value="" selected disabled>Choose one</option>
+      <option>Signed agricultural potential opinion</option>
+      <option>Representation for a CPTAQ application</option>
+      <option>Other question</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="municipality" class="form-label">Municipality</label>
+    <input type="text" id="municipality" name="municipality" class="form-control">
+  </div>
+
+  <div class="mb-3">
+    <label for="lots" class="form-label">Lot number(s) or address (optional)</label>
+    <input type="text" id="lots" name="lots" class="form-control">
+  </div>
+
+  <div class="mb-3">
+    <label for="stage" class="form-label">Stage of the file</label>
+    <select id="stage" name="stage" class="form-select">
+      <option value="" selected disabled>Choose one</option>
+      <option>Before filing</option>
+      <option>Application already filed</option>
+      <option>Response or notice received from the CPTAQ</option>
+      <option>I don't know</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="deadline" class="form-label">Deadline, if any (optional)</label>
+    <input type="text" id="deadline" name="deadline" class="form-control" placeholder="For example: March 15">
+  </div>
+
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea id="message" name="message" class="form-control" rows="6" required></textarea>
+  </div>
+
+  <div class="form-check mb-3">
+    <input type="checkbox" id="consent" name="consent" value="yes" class="form-check-input" required>
+    <label for="consent" class="form-check-label">I agree that my information be used to answer my request, as described in the <a href="/policy.html">privacy policy</a>.</label>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Send</button>
+</form>
+```

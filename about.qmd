@@ -34,6 +34,6 @@ I analyzed 133 decisions issued by the CPTAQ in four MRCs in Chaudière-Appalach
 
 I work independently. This site presents my [services](services.html) and articles on the agricultural zone, the LPTAA, and CPTAQ decisions.
 
-For professional inquiries: [contact form](https://tally.so/r/gDZMrJ)
+For professional inquiries: [contact form](/contact.html)
 
 See our [privacy policy](policy.html) to learn how your information is handled.

@@ -52,7 +52,7 @@ Décrivez-moi votre situation : je vous indique les prochaines étapes.
 
 ## Articles CPTAQ
 
-Ces articles sont informatifs et généraux ; chaque dossier mérite une évaluation propre à sa situation. Pour un échange professionnel, vous pouvez me contacter [**ici**](https://tally.so/r/gDZMrJ).
+Ces articles sont informatifs et généraux ; chaque dossier mérite une évaluation propre à sa situation. Pour un échange professionnel, vous pouvez me contacter [**ici**](/fr/contact.html).
 
 ::: {#sample-listings}
 :::

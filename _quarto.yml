@@ -17,7 +17,7 @@ website:
       - text: Services
         href: services.qmd
       - text: Contact
-        href: https://tally.so/r/gDZMrJ
+        href: contact.qmd
     right:
       - text: CPTAQ Articles
         href: blog.qmd
