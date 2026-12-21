@@ -1,0 +1,100 @@
+---
+title: "Lotissement en zone agricole : demande à la CPTAQ"
+description: "Diviser un lot en zone agricole pour créer de nouveaux lots? Quand une demande de lotissement à la CPTAQ (article 28 de la LPTAA) s'applique et comment elle se déroule."
+lang: fr
+toc: true
+draft: true  # brouillon : relecture de Johanie et passages « À VALIDER » à régler avant publication
+---
+
+::: page-hero
+<span class="hero-eyebrow">Situation · Article 28 de la LPTAA</span>
+
+# Lotissement en zone agricole
+
+Vous voulez diviser une propriété en zone agricole pour créer un ou plusieurs nouveaux lots.
+:::
+
+En zone agricole, la division d'une propriété en plusieurs lots est encadrée par la Loi sur la protection du territoire et des activités agricoles (LPTAA). L'article 28 interdit le lotissement sans l'autorisation de la Commission de protection du territoire agricole du Québec (CPTAQ), sous réserve des exceptions prévues par la loi. Cette page explique quand une demande de lotissement s'applique, ce que la Commission examine, le parcours d'une demande et les documents à rassembler.
+
+## Votre situation
+
+Cette page s'applique si vous voulez diviser un lot situé en zone agricole, que la division soit liée ou non à une vente. Quelques exemples :
+
+- Vous voulez détacher une partie de votre terre pour en faire un lot distinct.
+- Vous êtes arpenteur-géomètre et un client vous demande une opération cadastrale sur un lot en zone agricole.
+- Vous voulez séparer la résidence et son terrain du reste de la ferme.
+- Une municipalité reçoit une demande de permis de lotissement visant un lot en zone agricole.
+
+Lotissement et aliénation vont souvent ensemble : une division qui précède une vente peut aussi demander une autorisation d'aliénation. Voir la page [Aliénation d'un lot](alienation.qmd). <!-- À VALIDER : relation entre lotissement (art. 28) et aliénation (art. 29) ; confirmer qu'une même demande peut viser les deux. --> La LPTAA prévoit des exceptions et certaines situations bénéficient de droits acquis : une autorisation n'est pas requise dans tous les cas.
+
+## Ce que la Commission examine
+
+L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants. Pour un lotissement, la Commission regarde ce que chaque lot résultant peut produire et ce que la division change pour l'agriculture du secteur.
+
+Les autres éléments touchent notamment les activités agricoles existantes et la superficie des propriétés qui résulteraient de la division. <!-- À VALIDER : formulation résumée de deux éléments de l'article 62 ; confirmer avec le texte de la loi. --> Depuis le projet de loi 86, sanctionné le 25 mars 2025, la notion de « développement économique régional » est remplacée par le « développement durable du territoire », et le « dynamisme du territoire agricole » s'ajoute aux éléments considérés. La Commission retient les éléments pertinents selon chaque dossier.
+
+## Le parcours d'une demande
+
+1. **Dépôt à la Commission.** La demande est déposée à la CPTAQ par le propriétaire ou par un mandataire.
+2. **Transmission à la municipalité et à l'UPA.** La Commission transmet la demande à la municipalité et à l'Union des producteurs agricoles (UPA).
+3. **Vérification de la complétude.** La Commission vérifie que le dossier est complet. S'il manque un élément, le demandeur dispose de 90 jours pour le fournir. Après ce délai, le dossier est fermé sans remboursement des frais.
+4. **Analyse.** La Commission analyse la demande à la lumière des éléments de l'article 62.
+5. **Orientation préliminaire.** La Commission fait connaître son orientation préliminaire.
+6. **Observations écrites ou rencontre.** Le demandeur dispose de 30 jours pour présenter des observations écrites ou demander une rencontre avec la Commission.
+7. **Décision.** La Commission rend sa décision.
+
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois et peut varier selon la nature de l'autorisation.
+
+## Les documents à rassembler
+
+- Le titre de propriété complet et signé. Une promesse d'achat ne remplace pas le titre de propriété.
+- Un plan de localisation à l'échelle et signé, qui montre le lot actuel et les lots projetés.
+- Le formulaire de demande de la Commission.
+- Les frais exigés par la Commission.
+
+## Comment je peux vous aider
+
+**Mandataire de dossier.** Je prépare la demande, je la dépose à la Commission et je la suis jusqu'à la décision. Je suis le point de contact de la Commission pendant le traitement, je réponds aux demandes de complément et je prépare les observations écrites ou la rencontre après l'orientation préliminaire, au besoin. Je travaille avec l'arpenteur-géomètre ou le notaire au dossier, sans prendre leur rôle.
+
+**Diagnostic de potentiel agricole.** Je rédige et signe, à titre d'agronome, un document qui décrit le potentiel agricole du lot visé, des lots projetés et des lots avoisinants. Le diagnostic est préparé pour votre demande précise et peut être joint au dossier.
+
+La décision appartient à la Commission. Aucun accompagnement ne peut en garantir l'issue.
+
+## Cas type (composite)
+
+*Exemple composite, construit à partir de situations fréquentes. Il ne décrit aucun dossier réel.*
+
+Une productrice de La Nouvelle-Beauce veut détacher la partie boisée de sa terre, séparée du champ par un cours d'eau. L'arpenteur-géomètre qu'elle consulte lui indique qu'une autorisation de la Commission est nécessaire avant l'opération cadastrale. Le dossier rassemble le titre de propriété, un plan de localisation des deux lots projetés et un diagnostic de potentiel agricole qui compare la partie boisée, le champ et les lots avoisinants.
+
+## Questions fréquentes
+
+**L'arpenteur-géomètre peut-il faire l'opération cadastrale avant la décision?**
+L'article 28 interdit le lotissement sans autorisation, sauf exception. Votre arpenteur-géomètre peut vous indiquer à quel moment l'opération peut être réalisée. <!-- À VALIDER : moment où l'opération cadastrale peut être déposée par rapport à la décision. -->
+
+**Le plan de localisation, est-ce un plan cadastral?**
+Le plan de localisation demandé par la Commission doit être à l'échelle et signé. Il montre le lot actuel et les lots projetés. Confirmez avec la Commission ou avec votre arpenteur-géomètre le format attendu pour votre dossier.
+
+**Qui peut déposer la demande?**
+Toute personne peut déposer une demande pour son compte ou comme mandataire d'un tiers.
+
+**Combien de temps faut-il compter?**
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois. Il peut varier selon la nature de l'autorisation.
+
+**Que se passe-t-il si mon dossier est incomplet?**
+Vous avez 90 jours pour compléter le dossier. Après ce délai, la Commission le ferme sans rembourser les frais.
+
+## Limites
+
+Cette page décrit le cas général de l'article 28. Elle ne couvre pas en détail les exceptions prévues par la loi ni les droits acquis. Elle ne traite pas de la réglementation municipale de lotissement, qui relève de la municipalité. L'analyse de la demande et la décision appartiennent à la Commission. Les délais indiqués sont ceux qu'annonce la CPTAQ et ne sont pas garantis. Cette page ne remplace pas un avis juridique.
+
+## Sources
+
+- *Loi sur la protection du territoire et des activités agricoles* (RLRQ, c. P-41.1), LégisQuébec. <!-- À VALIDER : référence RLRQ et lien https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1 -->
+- Commission de protection du territoire agricole du Québec, pages « Transmettre les documents requis » et schéma de cheminement d'une demande. <!-- À VALIDER : ajouter les liens exacts des deux pages du site de la CPTAQ. -->
+- Québec.ca, régime d'autorisation en zone agricole. <!-- À VALIDER : ajouter le lien exact de la page Québec.ca. -->
+
+------------------------------------------------------------------------
+
+**Vous avez un projet de lotissement en zone agricole?** Décrivez-moi votre situation et l'étape de votre dossier. Je vous réponds avec les prochaines étapes.
+
+[Écrivez-moi](/fr/contact.html){.btn .btn-primary}

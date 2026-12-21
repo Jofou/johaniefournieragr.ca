@@ -1,0 +1,101 @@
+---
+title: "Utilisation à une fin autre que l'agriculture : demande à la CPTAQ"
+description: "Construire, aménager ou exploiter autre chose qu'une activité agricole sur un lot en zone agricole? Quand une demande à la CPTAQ (article 26 de la LPTAA) s'applique et comment elle se déroule."
+lang: fr
+toc: true
+draft: true  # brouillon : relecture de Johanie et passages « À VALIDER » à régler avant publication
+---
+
+::: page-hero
+<span class="hero-eyebrow">Situation · Article 26 de la LPTAA</span>
+
+# Utilisation à une fin autre que l'agriculture
+
+Vous voulez utiliser un lot en zone agricole pour autre chose que l'agriculture.
+:::
+
+En zone agricole, un lot sert d'abord à l'agriculture. L'article 26 de la Loi sur la protection du territoire et des activités agricoles (LPTAA) interdit de l'utiliser à une autre fin sans l'autorisation de la Commission de protection du territoire agricole du Québec (CPTAQ), sous réserve des exceptions prévues par la loi et des droits acquis. Cette page explique quand une demande d'utilisation à une fin autre que l'agriculture s'applique, ce que la Commission examine, le parcours d'une demande et les documents à rassembler.
+
+## Votre situation
+
+Cette page s'applique si vous voulez exercer sur un lot en zone agricole une activité qui n'est pas agricole. Quelques exemples :
+
+- Vous voulez construire une résidence sur un lot qui n'en a jamais eu.
+- Vous voulez aménager un atelier, un commerce ou un espace d'entreposage sur une partie de votre terre.
+- Une entreprise vous propose d'installer un équipement (par exemple une tour ou une infrastructure de services) sur votre lot.
+- Vous avez acheté un lot en zone agricole et voulez y exercer une activité qui n'était pas là avant.
+- Vous êtes conseiller municipal ou urbaniste et un citoyen dépose un projet non agricole en zone agricole.
+
+Certaines utilisations sont permises sans autorisation, par exemple en vertu de droits acquis ou d'exceptions prévues par la loi ou ses règlements. Une autorisation n'est donc pas requise dans tous les cas. <!-- À VALIDER : existence d'utilisations permises sans autorisation par règlement ; préciser lesquelles seulement après vérification. --> Pour les droits acquis, voir l'article [Droits acquis en zone agricole](../posts/droits-acquis-zone-agricole/index.qmd).
+
+## Ce que la Commission examine
+
+L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants. Pour une utilisation à une fin autre que l'agriculture, la Commission regarde ce que le lot pourrait produire et l'effet de l'utilisation projetée sur l'agriculture du secteur.
+
+Les autres éléments touchent notamment les activités agricoles existantes, les possibilités d'utilisation agricole des lots avoisinants et la disponibilité d'autres emplacements. <!-- À VALIDER : formulation résumée de trois éléments de l'article 62 (dont la notion d'espaces appropriés disponibles ailleurs) ; confirmer avec le texte de la loi. --> Depuis le projet de loi 86, sanctionné le 25 mars 2025, la notion de « développement économique régional » est remplacée par le « développement durable du territoire », et le « dynamisme du territoire agricole » s'ajoute aux éléments considérés. La Commission retient les éléments pertinents selon chaque dossier.
+
+## Le parcours d'une demande
+
+1. **Dépôt à la Commission.** La demande est déposée à la CPTAQ par le propriétaire ou par un mandataire.
+2. **Transmission à la municipalité et à l'UPA.** La Commission transmet la demande à la municipalité et à l'Union des producteurs agricoles (UPA).
+3. **Vérification de la complétude.** La Commission vérifie que le dossier est complet. S'il manque un élément, le demandeur dispose de 90 jours pour le fournir. Après ce délai, le dossier est fermé sans remboursement des frais.
+4. **Analyse.** La Commission analyse la demande à la lumière des éléments de l'article 62.
+5. **Orientation préliminaire.** La Commission fait connaître son orientation préliminaire.
+6. **Observations écrites ou rencontre.** Le demandeur dispose de 30 jours pour présenter des observations écrites ou demander une rencontre avec la Commission.
+7. **Décision.** La Commission rend sa décision.
+
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois et peut varier selon la nature de l'autorisation.
+
+## Les documents à rassembler
+
+- Le titre de propriété complet et signé. Une promesse d'achat ne remplace pas le titre de propriété.
+- Un plan de localisation à l'échelle et signé, qui montre la superficie visée par l'utilisation projetée.
+- Le formulaire de demande de la Commission.
+- Les frais exigés par la Commission.
+
+## Comment je peux vous aider
+
+**Mandataire de dossier.** Je prépare la demande, je la dépose à la Commission et je la suis jusqu'à la décision. Je suis le point de contact de la Commission pendant le traitement, je réponds aux demandes de complément et je prépare les observations écrites ou la rencontre après l'orientation préliminaire, au besoin. La conformité au zonage municipal et la recherche d'emplacements hors de la zone agricole relèvent d'autres professionnels : je travaille avec eux au besoin.
+
+**Diagnostic de potentiel agricole.** Je rédige et signe, à titre d'agronome, un document qui décrit le potentiel agricole de la superficie visée et des lots avoisinants. Le diagnostic est préparé pour votre demande précise et peut être joint au dossier.
+
+La décision appartient à la Commission. Aucun accompagnement ne peut en garantir l'issue.
+
+## Cas type (composite)
+
+*Exemple composite, construit à partir de situations fréquentes. Il ne décrit aucun dossier réel.*
+
+Un couple achète un lot boisé en zone agricole dans Les Maskoutains et veut y construire une résidence. Le lot n'a jamais eu de résidence. La municipalité leur indique qu'une autorisation de la Commission est nécessaire avant le permis de construction. Le dossier rassemble le titre de propriété, un plan de localisation de la superficie visée et un diagnostic de potentiel agricole qui décrit le lot, sa situation par rapport aux exploitations voisines et les lots avoisinants.
+
+## Questions fréquentes
+
+**La municipalité peut-elle m'émettre un permis avant la décision?**
+Quand une autorisation de la Commission est nécessaire, la municipalité attend en général la décision avant d'émettre le permis. Confirmez auprès de votre municipalité. <!-- À VALIDER : pratique municipale et obligation légale liées à l'émission de permis en zone agricole. -->
+
+**Mon projet est conforme au zonage municipal. Est-ce suffisant?**
+Non. Le zonage municipal et l'autorisation de la Commission sont deux démarches distinctes. Le projet doit respecter les deux. <!-- À VALIDER : affirmation de droit sur la distinction zonage municipal et LPTAA. -->
+
+**Qui peut déposer la demande?**
+Toute personne peut déposer une demande pour son compte ou comme mandataire d'un tiers.
+
+**Combien de temps faut-il compter?**
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois. Il peut varier selon la nature de l'autorisation.
+
+**Que se passe-t-il si mon dossier est incomplet?**
+Vous avez 90 jours pour compléter le dossier. Après ce délai, la Commission le ferme sans rembourser les frais.
+
+## Limites
+
+Cette page décrit le cas général de l'article 26. Elle ne couvre pas en détail les exceptions prévues par la loi et ses règlements, les droits acquis, ni les régimes particuliers (par exemple les déclarations ou les avis de conformité). <!-- À VALIDER : existence et nom exact des régimes particuliers (déclaration, avis de conformité) ; retirer si non pertinent. --> Elle ne traite pas de la conformité au zonage municipal. L'analyse de la demande et la décision appartiennent à la Commission. Les délais indiqués sont ceux qu'annonce la CPTAQ et ne sont pas garantis. Cette page ne remplace pas un avis juridique.
+
+## Sources
+
+- *Loi sur la protection du territoire et des activités agricoles* (RLRQ, c. P-41.1), LégisQuébec. <!-- À VALIDER : référence RLRQ et lien https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1 -->
+- Commission de protection du territoire agricole du Québec, pages « Transmettre les documents requis » et schéma de cheminement d'une demande. <!-- À VALIDER : ajouter les liens exacts des deux pages du site de la CPTAQ. -->
+- Québec.ca, régime d'autorisation en zone agricole. <!-- À VALIDER : ajouter le lien exact de la page Québec.ca. -->
+
+------------------------------------------------------------------------
+
+**Vous avez un projet non agricole en zone agricole?** Décrivez-moi votre situation et l'étape de votre dossier. Je vous réponds avec les prochaines étapes.
+
+[Écrivez-moi](/fr/contact.html){.btn .btn-primary}

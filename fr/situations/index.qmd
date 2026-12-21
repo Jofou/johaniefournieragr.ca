@@ -1,0 +1,59 @@
+---
+title: "Votre situation en zone agricole : demandes à la CPTAQ"
+description: "Aliénation, lotissement, utilisation à une fin autre que l'agriculture ou exclusion : reconnaître votre situation avant une demande à la CPTAQ, et comprendre le parcours."
+lang: fr
+toc: true
+draft: true  # brouillon : relecture de Johanie et passages « À VALIDER » à régler avant publication
+---
+
+::: page-hero
+<span class="hero-eyebrow">Zone agricole et CPTAQ</span>
+
+# Votre situation
+
+Quatre situations fréquentes qui peuvent demander une démarche auprès de la Commission.
+:::
+
+En zone agricole, plusieurs projets passent par la Commission de protection du territoire agricole du Québec (CPTAQ) : vendre une partie de sa terre, la diviser, l'utiliser pour autre chose que l'agriculture ou la retirer de la zone agricole. Chaque situation relève d'une règle différente de la Loi sur la protection du territoire et des activités agricoles (LPTAA), et la loi prévoit des exceptions et des droits acquis. Cette section vous aide à reconnaître votre situation, à comprendre le parcours d'une demande et à savoir quoi préparer.
+
+## Quatre situations
+
+**[Aliénation d'un lot](alienation.qmd)** (article 29). Vous voulez vendre ou céder une partie de votre propriété et garder un droit sur un lot contigu.
+
+**[Lotissement](lotissement.qmd)** (article 28). Vous voulez diviser un lot en zone agricole pour créer un ou plusieurs nouveaux lots.
+
+**[Utilisation à une fin autre que l'agriculture](utilisation-non-agricole.qmd)** (article 26). Vous voulez construire, aménager ou exploiter autre chose qu'une activité agricole sur un lot en zone agricole.
+
+**[Exclusion de la zone agricole](exclusion.qmd).** Un lot ou un secteur serait retiré de la zone agricole. Cette demande est en général présentée par une municipalité ou une MRC. <!-- À VALIDER : qui peut déposer une demande d'exclusion. -->
+
+Votre projet touche plus d'une situation (par exemple un lotissement suivi d'une vente)? C'est fréquent. Décrivez-le dans votre message : je vous indique les démarches qui s'appliquent.
+
+## Ce que ces situations ont en commun
+
+**Le potentiel agricole d'abord.** L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants.
+
+**Un même parcours de base.** Dépôt à la Commission, transmission à la municipalité et à l'UPA, vérification de la complétude, analyse, orientation préliminaire, période de 30 jours pour les observations écrites ou une rencontre, puis décision. Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois et peut varier selon la nature de l'autorisation.
+
+**Un dossier complet dès le dépôt.** Si le dossier est incomplet, le demandeur dispose de 90 jours pour le compléter. Après ce délai, la Commission ferme le dossier sans rembourser les frais.
+
+## Deux services
+
+**Mandataire de dossier.** Je prépare la demande, je la dépose à la Commission et je la suis jusqu'à la décision. Selon une analyse de 133 décisions de la Commission, un mandataire (avocat, notaire, MRC ou consultant) intervient dans 23 % des cas. <!-- À VALIDER : chiffre tiré du corpus de 133 décisions ; confirmer avec le tableur source. -->
+
+**Diagnostic de potentiel agricole.** Je rédige et signe, à titre d'agronome, un document qui décrit le potentiel agricole du lot visé et des lots avoisinants, préparé pour votre demande et joint au dossier. Selon une analyse de 133 décisions de la Commission, un diagnostic agronomique est présent dans 3,8 % des cas. <!-- À VALIDER : chiffre tiré du corpus de 133 décisions ; confirmer avec le tableur source. -->
+
+Le détail des deux services se trouve à la page [Mes services](/fr/services.html). La décision appartient à la Commission : aucun accompagnement ne peut en garantir l'issue.
+
+## Territoire
+
+Je travaille principalement dans les MRC de Bellechasse, de La Nouvelle-Beauce, des Maskoutains et de Marguerite-D'Youville. Pour un dossier ailleurs au Québec, écrivez-moi : je vous dirai si je peux le prendre. <!-- À VALIDER : territoire de service et prise en charge de dossiers hors de ces quatre MRC (décision d'affaires). -->
+
+## Limites
+
+Ces pages décrivent les situations générales. Elles ne couvrent pas en détail les exceptions prévues par la loi ni les droits acquis. L'analyse et la décision appartiennent à la Commission, et les délais indiqués ne sont pas garantis. Ces pages ne remplacent pas un avis juridique.
+
+------------------------------------------------------------------------
+
+**Vous ne savez pas quelle situation est la vôtre?** Décrivez-moi votre projet et l'étape de votre dossier. Je vous réponds avec les prochaines étapes.
+
+[Écrivez-moi](/fr/contact.html){.btn .btn-primary}
