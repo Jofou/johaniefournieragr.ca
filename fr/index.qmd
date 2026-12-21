@@ -1,7 +1,7 @@
 ---
 title: "Johanie Fournier, agr., M.Sc."
 subtitle: "Agronome : potentiel agricole et demandes à la CPTAQ."
-description: "Johanie Fournier, agronome : avis de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ (zone agricole, LPTAA)."
+description: "Johanie Fournier, agronome : diagnostic de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ (zone agricole, LPTAA)."
 page-layout: full
 format:
   html:
@@ -21,14 +21,14 @@ listing:
 ::: hero
 <span class="hero-eyebrow">Zone agricole et CPTAQ</span>
 
-Vous préparez une demande à la Commission de protection du territoire agricole du Québec? J'accompagne propriétaires, promoteurs et professionnels avec un avis de potentiel agricole signé, ou en prenant en charge l'ensemble du dossier à titre de mandataire.
+Vous préparez une demande à la Commission de protection du territoire agricole du Québec? J'accompagne propriétaires, promoteurs et professionnels avec un diagnostic de potentiel agricole signé, ou en prenant en charge l'ensemble du dossier à titre de mandataire.
 :::
 
 :::::: {.grid .g-4}
 ::: {.g-col-12 .g-col-md-4}
 ### Potentiel agricole
 
-Un avis agronomique signé sur le potentiel agricole de votre lot et des lots avoisinants, au cœur des critères qu'applique la CPTAQ.
+Un diagnostic agronomique signé sur le potentiel agricole de votre lot et des lots avoisinants, au cœur des critères qu'applique la CPTAQ.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
