@@ -3,7 +3,7 @@ title: "Votre situation en zone agricole : demandes à la CPTAQ"
 description: "Aliénation, lotissement, utilisation à une fin autre que l'agriculture ou exclusion : reconnaître votre situation avant une demande à la CPTAQ, et comprendre le parcours."
 lang: fr
 toc: true
-draft: true  # brouillon : relecture de Johanie et passages « À VALIDER » à régler avant publication
+draft: true  # brouillon : relecture de Johanie ; chiffres du corpus et territoire à confirmer (À VALIDER)
 ---
 
 ::: page-hero
@@ -14,7 +14,7 @@ draft: true  # brouillon : relecture de Johanie et passages « À VALIDER » à 
 Quatre situations fréquentes qui peuvent demander une démarche auprès de la Commission.
 :::
 
-En zone agricole, plusieurs projets passent par la Commission de protection du territoire agricole du Québec (CPTAQ) : vendre une partie de sa terre, la diviser, l'utiliser pour autre chose que l'agriculture ou la retirer de la zone agricole. Chaque situation relève d'une règle différente de la Loi sur la protection du territoire et des activités agricoles (LPTAA), et la loi prévoit des exceptions et des droits acquis. Cette section vous aide à reconnaître votre situation, à comprendre le parcours d'une demande et à savoir quoi préparer.
+En zone agricole, plusieurs projets passent par la Commission de protection du territoire agricole du Québec (CPTAQ) : vendre une partie de sa terre, la diviser, l'utiliser pour autre chose que l'agriculture ou la retirer de la zone agricole. Chaque situation relève d'une règle différente de la Loi sur la protection du territoire et des activités agricoles (LPTAA), et la loi prévoit des cas d'exception et des droits acquis. Cette section vous aide à reconnaître votre situation, à comprendre le parcours d'une demande et à savoir quoi préparer.
 
 ## Quatre situations
 
@@ -24,7 +24,7 @@ En zone agricole, plusieurs projets passent par la Commission de protection du t
 
 **[Utilisation à une fin autre que l'agriculture](utilisation-non-agricole.qmd)** (article 26). Vous voulez construire, aménager ou exploiter autre chose qu'une activité agricole sur un lot en zone agricole.
 
-**[Exclusion de la zone agricole](exclusion.qmd).** Un lot ou un secteur serait retiré de la zone agricole. Cette demande est en général présentée par une municipalité ou une MRC. <!-- À VALIDER : qui peut déposer une demande d'exclusion. -->
+**[Exclusion de la zone agricole](exclusion.qmd).** Un lot ou un secteur serait retiré de la zone agricole. Seules une MRC ou une communauté métropolitaine peuvent présenter cette demande (article 65).
 
 Votre projet touche plus d'une situation (par exemple un lotissement suivi d'une vente)? C'est fréquent. Décrivez-le dans votre message : je vous indique les démarches qui s'appliquent.
 
@@ -32,9 +32,9 @@ Votre projet touche plus d'une situation (par exemple un lotissement suivi d'une
 
 **Le potentiel agricole d'abord.** L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants.
 
-**Un même parcours de base.** Dépôt à la Commission, transmission à la municipalité et à l'UPA, vérification de la complétude, analyse, orientation préliminaire, période de 30 jours pour les observations écrites ou une rencontre, puis décision. Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois et peut varier selon la nature de l'autorisation.
+**Un même parcours de base.** Dépôt à la Commission, vérification de la complétude, transmission à la municipalité et à l'UPA (la municipalité a 60 jours pour faire sa recommandation), analyse, puis décision. Avant une décision défavorable ou assortie de conditions, la Commission transmet son orientation préliminaire, et le demandeur a 30 jours pour présenter des observations écrites ou demander une rencontre. Selon la CPTAQ, le délai de traitement d'une demande d'autorisation est généralement de 4 à 6 mois et peut varier selon la nature de l'autorisation.
 
-**Un dossier complet dès le dépôt.** Si le dossier est incomplet, le demandeur dispose de 90 jours pour le compléter. Après ce délai, la Commission ferme le dossier sans rembourser les frais.
+**Un dossier complet dès le dépôt.** S'il manque un document, la Commission précise un délai pour le fournir. Si ce délai n'est pas respecté, le dossier peut être fermé sans autre avis et sans remboursement des frais.
 
 ## Deux services
 
@@ -50,7 +50,14 @@ Je travaille principalement dans les MRC de Bellechasse, de La Nouvelle-Beauce, 
 
 ## Limites
 
-Ces pages décrivent les situations générales. Elles ne couvrent pas en détail les exceptions prévues par la loi ni les droits acquis. L'analyse et la décision appartiennent à la Commission, et les délais indiqués ne sont pas garantis. Ces pages ne remplacent pas un avis juridique.
+Ces pages décrivent les situations générales. Elles ne couvrent pas en détail les cas d'exception prévus par règlement ni les droits acquis. L'analyse et la décision appartiennent à la Commission, et les délais indiqués ne sont pas garantis. Ces pages ne remplacent pas un avis juridique.
+
+## Sources
+
+- *Loi sur la protection du territoire et des activités agricoles* (RLRQ, c. P-41.1), [LégisQuébec](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1), texte à jour au 15 octobre 2026.
+- Commission de protection du territoire agricole du Québec, [Processus de traitement](https://www.cptaq.gouv.qc.ca/autorisation/demandes-dautorisation-en-vertu-de-la-lptaa/processus-de-traitement) et [Demande d'exclusion](https://www.cptaq.gouv.qc.ca/autorisation/demande-dexclusion-ou-a-portee-collective/demande-dexclusion).
+- Québec.ca, [Régime d'autorisation propre à la zone agricole](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/enjeux/regime-autorisation-zone-agricole).
+- Pages consultées le 21 décembre 2026.
 
 ------------------------------------------------------------------------
 
