@@ -1,6 +1,6 @@
 ---
 title: "Mes services"
-description: "Avis de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ, par Johanie Fournier, agronome."
+description: "Diagnostic de potentiel agricole signé et service de mandataire pour les demandes à la CPTAQ, par Johanie Fournier, agronome."
 css: ../services-styles-addition.css
 toc: false
 include-in-header:
@@ -20,7 +20,7 @@ Agronome, membre de l'Ordre des agronomes du Québec. 15 ans d'expérience en ag
 :::
 
 ::: svc-toc
-[Volet 1 — Avis de potentiel agricole](#avis)
+[Volet 1 — Diagnostic de potentiel agricole](#diagnostic)
 
 [Volet 2 — Mandataire CPTAQ](#mandataire)
 
@@ -29,24 +29,24 @@ Agronome, membre de l'Ordre des agronomes du Québec. 15 ans d'expérience en ag
 [Parlons de votre dossier](#contact)
 :::
 
-:::: {#avis .svc-service}
+:::: {#diagnostic .svc-service}
 <img src="/images/services/icon-cptaq.png" class="svc-icon"/>
 
-## Volet 1 — Avis de potentiel agricole signé
+## Volet 1 — Diagnostic de potentiel agricole signé
 
-Une demande à la CPTAQ (aliénation, lotissement ou utilisation à une fin autre que l'agriculture) repose en bonne partie sur le potentiel agricole du lot visé et des lots avoisinants, les premiers critères que la Commission examine. Je rédige un avis professionnel, signé à titre d'agronome, qui documente ce potentiel pour votre lot. Mon analyse s'appuie notamment sur les données pédologiques (IRDA), LiDAR et satellitaires (Sentinel-2) disponibles. L'avis est préparé pour votre demande précise et peut y être joint.
+Une demande à la CPTAQ (aliénation, lotissement ou utilisation à une fin autre que l'agriculture) repose en bonne partie sur le potentiel agricole du lot visé et des lots avoisinants, les premiers critères que la Commission examine. Je rédige un diagnostic professionnel, signé à titre d'agronome, qui documente ce potentiel pour votre lot. Mon analyse s'appuie notamment sur les données pédologiques (IRDA), LiDAR et satellitaires (Sentinel-2) disponibles. Le diagnostic est préparé pour votre demande précise et peut y être joint.
 
 ::: svc-who
 [Pour qui]{.svc-who-label} propriétaires, promoteurs, notaires, avocats, municipalités et MRC qui préparent une demande à la CPTAQ.
 :::
 
-[À noter : chaque avis est préparé à partir de données géospatiales traitées par mes outils d'analyse, puis vérifié, validé et signé par moi à titre d'agronome. Aucun document n'est remis sans cette validation.]{.svc-note}
+[À noter : chaque diagnostic est préparé à partir de données géospatiales traitées par mes outils d'analyse, puis vérifié, validé et signé par moi à titre d'agronome. Aucun document n'est remis sans cette validation.]{.svc-note}
 ::::
 
 :::: {#mandataire .svc-service}
 ## Volet 2 — Mandataire pour votre demande à la CPTAQ
 
-Pour ceux qui préfèrent confier l'ensemble du processus, je prends en charge la demande du début à la fin : l'avis de potentiel agricole, le montage du dossier, le dépôt formel à la CPTAQ, le rôle de point de contact avec la Commission pendant le traitement, et la représentation lors des échanges jusqu'à la décision.
+Pour ceux qui préfèrent confier l'ensemble du processus, je prends en charge la demande du début à la fin : le diagnostic de potentiel agricole, le montage du dossier, le dépôt formel à la CPTAQ, le rôle de point de contact avec la Commission pendant le traitement, et la représentation lors des échanges jusqu'à la décision.
 
 ::: svc-who
 [Pour qui]{.svc-who-label} propriétaires et producteurs qui ne souhaitent pas gérer eux-mêmes les échanges avec la Commission.

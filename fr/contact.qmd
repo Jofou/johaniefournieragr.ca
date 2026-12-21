@@ -58,6 +58,19 @@ Pour discuter d'une demande à la CPTAQ, décrivez votre situation ci-dessous. P
   </div>
 
   <div class="mb-3">
+    <label for="referral" class="form-label">Comment m'avez-vous connue?</label>
+    <select id="referral" name="referral" class="form-select">
+      <option value="" selected disabled>Choisissez</option>
+      <option>Recommandation d'un professionnel</option>
+      <option>Recherche Google</option>
+      <option>Facebook</option>
+      <option>LinkedIn</option>
+      <option>Article du blog</option>
+      <option>Autre</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
     <label for="message" class="form-label">Message</label>
     <textarea id="message" name="message" class="form-control" rows="6" required></textarea>
   </div>

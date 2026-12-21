@@ -1,6 +1,6 @@
 ---
 title: "My Services"
-description: "Signed agricultural potential opinions and full-service representation for CPTAQ applications, by Johanie Fournier, agronomist."
+description: "Signed agricultural potential assessments and full-service representation for CPTAQ applications, by Johanie Fournier, agronomist."
 css: services-styles-addition.css
 toc: false
 include-in-header:
@@ -20,7 +20,7 @@ Agronomist, member of the Ordre des agronomes du Québec. 15 years of experience
 :::
 
 ::: svc-toc
-[Service 1 — Agricultural potential opinion](#avis)
+[Service 1 — Agricultural potential assessment](#diagnostic)
 
 [Service 2 — CPTAQ representation](#mandataire)
 
@@ -29,24 +29,24 @@ Agronomist, member of the Ordre des agronomes du Québec. 15 years of experience
 [Let's talk about your file](#contact)
 :::
 
-:::: {#avis .svc-service}
+:::: {#diagnostic .svc-service}
 <img src="/images/services/icon-cptaq.png" class="svc-icon"/>
 
-## Service 1 — Signed agricultural potential opinion
+## Service 1 — Signed agricultural potential assessment
 
-A CPTAQ application (transfer, subdivision, or use for purposes other than agriculture) rests largely on the agricultural potential of the lot in question and of neighbouring lots, the first criteria the Commission examines. I write a professional opinion, signed as an agronomist, documenting that potential for your lot. My analysis draws in particular on available soil (IRDA), LiDAR, and satellite (Sentinel-2) data. The opinion is prepared for your specific application and can be filed with it.
+A CPTAQ application (transfer, subdivision, or use for purposes other than agriculture) rests largely on the agricultural potential of the lot in question and of neighbouring lots, the first criteria the Commission examines. I write a professional assessment, signed as an agronomist, documenting that potential for your lot. My analysis draws in particular on available soil (IRDA), LiDAR, and satellite (Sentinel-2) data. The assessment is prepared for your specific application and can be filed with it.
 
 ::: svc-who
 [Who it's for]{.svc-who-label} landowners, developers, notaries, lawyers, municipalities, and MRCs preparing a CPTAQ application.
 :::
 
-[Please note: every opinion is prepared from geospatial data processed with my analysis tools, then reviewed, validated, and signed by me as an agronomist. No document is released without that validation.]{.svc-note}
+[Please note: every assessment is prepared from geospatial data processed with my analysis tools, then reviewed, validated, and signed by me as an agronomist. No document is released without that validation.]{.svc-note}
 ::::
 
 :::: {#mandataire .svc-service}
 ## Service 2 — Representation for your CPTAQ application
 
-For those who prefer to hand off the whole process, I handle the application from start to finish: the agricultural potential opinion, building the file, formal filing with the CPTAQ, acting as the point of contact with the Commission during its review, and representation in exchanges with the Commission through to the decision.
+For those who prefer to hand off the whole process, I handle the application from start to finish: the agricultural potential assessment, building the file, formal filing with the CPTAQ, acting as the point of contact with the Commission during its review, and representation in exchanges with the Commission through to the decision.
 
 ::: svc-who
 [Who it's for]{.svc-who-label} landowners and farmers who would rather not manage exchanges with the Commission themselves.

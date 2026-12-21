@@ -1,0 +1,103 @@
+---
+title: "Aliénation d'un lot en zone agricole : demande à la CPTAQ"
+description: "Vendre ou céder une partie de votre terre en zone agricole et garder le reste? Quand une demande d'aliénation à la CPTAQ (article 29 de la LPTAA) s'applique et comment elle se déroule."
+lang: fr
+toc: true
+draft: true  # brouillon : relecture de Johanie avant publication
+---
+
+::: page-hero
+<span class="hero-eyebrow">Situation · Article 29 de la LPTAA</span>
+
+# Aliénation d'un lot en zone agricole
+
+Vous voulez vendre ou céder une partie d'une propriété en zone agricole et garder le reste.
+:::
+
+En zone agricole, la Loi sur la protection du territoire et des activités agricoles (LPTAA) encadre la vente d'une partie d'une propriété. Son article 29 interdit, sans l'autorisation de la Commission de protection du territoire agricole du Québec (CPTAQ), l'aliénation d'un lot lorsque le vendeur conserve un droit d'aliénation sur un lot contigu, sauf dans les cas prévus par règlement. Cette page explique quand une demande d'aliénation s'applique, ce que la Commission examine, le parcours d'une demande et les documents à rassembler.
+
+## Votre situation
+
+Cette page s'applique si vous êtes propriétaire en zone agricole et que vous voulez céder un lot tout en gardant un droit d'aliénation sur un lot contigu. Pour la loi, un lot séparé du premier par un chemin public, un chemin de fer ou une emprise d'utilité publique compte aussi comme contigu. Quelques exemples :
+
+- Vous vendez un lot boisé et gardez le lot en culture qui le touche.
+- Vous cédez à un voisin producteur une bande de terre qui borde sa propriété.
+- Vous préparez une transmission à un enfant et voulez séparer un lot du reste de la ferme.
+- Vous êtes notaire ou avocat et une transaction en cours vise un lot contigu à un autre lot que le vendeur conserve.
+- Une promesse d'achat est signée et l'acheteur demande si l'autorisation de la Commission est nécessaire.
+
+L'article 29 s'applique « sauf dans les cas et conditions déterminés par règlement ». Les superficies qui bénéficient de droits acquis suivent leurs propres règles : on les lotit ou les aliène au moyen d'une déclaration à la Commission (article 32.1). Le fait qu'un lot soit en zone agricole ne veut donc pas dire qu'une autorisation est requise dans tous les cas.
+
+## Ce que la Commission examine
+
+L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants. Pour une aliénation, la Commission regarde donc ce que le lot cédé et le lot conservé peuvent produire, et ce que la séparation change pour l'agriculture du secteur.
+
+Les autres éléments portent notamment sur les possibilités d'utilisation du lot à des fins d'agriculture, les conséquences sur les activités agricoles existantes, l'homogénéité de la communauté et de l'exploitation agricoles, et la constitution de propriétés dont la superficie est suffisante pour la pratique de l'agriculture. Depuis la *Loi visant à assurer la pérennité du territoire agricole et sa vitalité* (projet de loi 86, 2025), l'article 62 parle de « l'effet sur le développement durable du territoire » et compte aussi « le dynamisme du territoire agricole ». La Commission retient les éléments pertinents selon chaque dossier.
+
+## Le parcours d'une demande
+
+1. **Dépôt à la Commission.** La demande est déposée à la CPTAQ par le propriétaire ou par un mandataire.
+2. **Vérification de la complétude.** La Commission vérifie que le dossier est complet et que les frais sont payés. S'il manque un document, elle écrit au demandeur et précise un délai pour le fournir. Si ce délai n'est pas respecté, le dossier peut être fermé sans autre avis et sans remboursement des frais.
+3. **Transmission à la municipalité et à l'UPA.** La Commission transmet la demande à la municipalité locale et à l'Union des producteurs agricoles (UPA). La municipalité a 60 jours pour lui faire une recommandation.
+4. **Analyse.** La Commission analyse la demande à la lumière des éléments de l'article 62. Elle peut demander des documents supplémentaires.
+5. **Orientation préliminaire.** Avant de rendre une décision défavorable ou assortie de conditions, la Commission transmet au demandeur un compte rendu de la demande et son orientation préliminaire.
+6. **Observations écrites ou rencontre.** Le demandeur dispose alors de 30 jours pour présenter des observations écrites ou demander une rencontre avec la Commission.
+7. **Décision.** La Commission rend sa décision.
+
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois. Il peut varier selon la nature de l'autorisation et s'allonge si des observations écrites ou une rencontre sont demandées après l'orientation préliminaire.
+
+## Les documents à rassembler
+
+- Le titre de propriété complet et signé (par exemple l'acte de vente). Une offre ou une promesse d'achat n'est pas un titre de propriété.
+- Un plan de localisation à l'échelle, daté et signé, qui montre le lot visé et le lot conservé.
+- Le formulaire de demande de la Commission.
+- Les frais exigés par la Commission.
+
+## Comment je peux vous aider
+
+**Mandataire de dossier.** Je prépare la demande, je la dépose à la Commission et je la suis jusqu'à la décision. Je suis le point de contact de la Commission pendant le traitement, je réponds aux demandes de complément et je prépare les observations écrites ou la rencontre après l'orientation préliminaire, au besoin. Toute personne peut déposer une demande pour son compte ou comme mandataire d'un tiers : ce service s'adresse à ceux qui préfèrent confier ces étapes.
+
+**Diagnostic de potentiel agricole.** Je rédige et signe, à titre d'agronome, un document qui décrit le potentiel agricole du lot visé et des lots avoisinants. Le diagnostic est préparé pour votre demande précise et peut être joint au dossier. Il peut aussi servir à un notaire ou à un avocat qui conseille un client avant une transaction.
+
+La décision appartient à la Commission. Aucun accompagnement ne peut en garantir l'issue.
+
+## Cas type (composite)
+
+*Exemple composite, construit à partir de situations fréquentes. Il ne décrit aucun dossier réel.*
+
+Un propriétaire de Bellechasse possède deux lots contigus : un lot en culture et un lot boisé en pente. Il veut vendre le lot boisé à un voisin et garder le lot en culture. Le notaire de l'acheteur signale que la transaction demande une autorisation de la Commission. Le dossier rassemble le titre de propriété, un plan de localisation des deux lots et un diagnostic de potentiel agricole qui décrit le boisé, le lot en culture et les lots avoisinants. La demande est déposée avant la signature de l'acte de vente.
+
+## Questions fréquentes
+
+**Est-ce que je peux signer l'acte de vente avant la décision?**
+Une aliénation faite en contravention de l'article 29 est annulable, à moins d'être autorisée par la suite par la Commission (article 30). Votre notaire peut vous indiquer comment structurer la transaction en attendant la décision.
+
+**Une promesse d'achat suffit-elle pour déposer la demande?**
+Non. La Commission demande le titre de propriété complet et signé. Une promesse d'achat ne le remplace pas.
+
+**Qui peut déposer la demande?**
+Toute personne physique ou morale peut déposer une demande pour son propre compte ou comme mandataire d'un tiers.
+
+**Combien de temps faut-il compter?**
+Selon la CPTAQ, le délai de traitement est généralement de 4 à 6 mois. Il peut varier selon la nature de l'autorisation et s'allonge si des observations écrites ou une rencontre sont demandées.
+
+**Que se passe-t-il si mon dossier est incomplet?**
+La Commission vous écrit et précise un délai pour fournir les documents manquants. Si ce délai n'est pas respecté, le dossier peut être fermé sans autre avis et sans remboursement des frais.
+
+## Limites
+
+Cette page décrit le cas général de l'article 29. Elle ne couvre pas en détail les cas prévus par règlement ni les droits acquis. L'analyse de la demande et la décision appartiennent à la Commission. Les délais indiqués sont ceux qu'annonce la CPTAQ et ne sont pas garantis. Cette page ne remplace pas un avis juridique : pour la structure de la transaction, consultez votre notaire ou votre avocat.
+
+## Sources
+
+- *Loi sur la protection du territoire et des activités agricoles* (RLRQ, c. P-41.1), [LégisQuébec](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1), texte à jour au 15 octobre 2026.
+- Commission de protection du territoire agricole du Québec, [Transmettre les documents requis](https://www.cptaq.gouv.qc.ca/autorisation/demandes-dautorisation-en-vertu-de-la-lptaa/comment-faire-une-demande-dautorisation/transmettre-les-documents-requis), [Processus de traitement](https://www.cptaq.gouv.qc.ca/autorisation/demandes-dautorisation-en-vertu-de-la-lptaa/processus-de-traitement) et [schéma de cheminement d'une demande](https://www.cptaq.gouv.qc.ca/fileadmin/autorisation/schema-cheminement-demande-lptaa.pdf) (PDF).
+- Commission de protection du territoire agricole du Québec, [Projet de loi 86](https://www.cptaq.gouv.qc.ca/pl86).
+- Québec.ca, [Régime d'autorisation propre à la zone agricole](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/enjeux/regime-autorisation-zone-agricole).
+- Pages consultées le 21 décembre 2026.
+
+------------------------------------------------------------------------
+
+**Vous avez un projet d'aliénation en zone agricole?** Décrivez-moi votre situation et l'étape de votre dossier. Je vous réponds avec les prochaines étapes.
+
+[Écrivez-moi](/fr/contact.html){.btn .btn-primary}

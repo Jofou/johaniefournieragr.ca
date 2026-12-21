@@ -1,7 +1,7 @@
 ---
 title: "Johanie Fournier, agr., M.Sc."
 subtitle: "Agronomist: agricultural potential and CPTAQ applications."
-description: "Johanie Fournier, agronomist: signed agricultural potential opinions and representation for CPTAQ applications (Quebec agricultural zone, LPTAA)."
+description: "Johanie Fournier, agronomist: signed agricultural potential assessments and representation for CPTAQ applications (Quebec agricultural zone, LPTAA)."
 page-layout: full
 lang: en
 format:
@@ -22,14 +22,14 @@ listing:
 ::: hero
 <span class="hero-eyebrow">Agricultural zone and CPTAQ</span>
 
-Preparing an application to the Commission de protection du territoire agricole du Québec? I support landowners, developers, and professionals with a signed agricultural potential opinion, or by handling the entire file as your representative.
+Preparing an application to the Commission de protection du territoire agricole du Québec? I support landowners, developers, and professionals with a signed agricultural potential assessment, or by handling the entire file as your representative.
 :::
 
 :::::: {.grid .g-4}
 ::: {.g-col-12 .g-col-md-4}
 ### Agricultural potential
 
-A signed agronomic opinion on the agricultural potential of your lot and neighbouring lots, at the heart of the criteria the CPTAQ applies.
+A signed agronomic assessment of the agricultural potential of your lot and neighbouring lots, at the heart of the criteria the CPTAQ applies.
 :::
 
 ::: {.g-col-12 .g-col-md-4}

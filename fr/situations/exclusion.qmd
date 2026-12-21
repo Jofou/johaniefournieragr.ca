@@ -1,0 +1,104 @@
+---
+title: "Exclusion de la zone agricole : demande à la CPTAQ"
+description: "Retirer un lot ou un secteur de la zone agricole? Ce qu'est une demande d'exclusion à la CPTAQ, qui peut la présenter (MRC ou communauté) et comment elle se déroule."
+lang: fr
+toc: true
+draft: true  # brouillon : relecture de Johanie avant publication
+---
+
+::: page-hero
+<span class="hero-eyebrow">Situation · Articles 65 et 65.1 de la LPTAA</span>
+
+# Exclusion de la zone agricole
+
+Un lot ou un secteur serait retiré de la zone agricole.
+:::
+
+Une autorisation de la Commission de protection du territoire agricole du Québec (CPTAQ) permet un usage précis sur un lot qui reste en zone agricole, alors qu'une exclusion retire le lot de la zone agricole. Selon l'article 65 de la Loi sur la protection du territoire et des activités agricoles (LPTAA), seules une municipalité régionale de comté (MRC) ou une communauté métropolitaine peuvent présenter une demande d'exclusion. Cette page explique quand une exclusion s'applique, ce que la Commission examine, le parcours d'une demande et les documents à rassembler.
+
+## Votre situation
+
+Cette page s'applique si le projet vise à retirer un lot ou un secteur de la zone agricole, plutôt qu'à obtenir une autorisation pour un usage précis. Quelques exemples :
+
+- Une MRC veut agrandir un périmètre d'urbanisation sur des lots en zone agricole.
+- Une municipalité locale souhaite une exclusion sur son territoire : elle doit passer par sa MRC.
+- Une MRC révise son schéma d'aménagement et un secteur en bordure de la zone agricole est visé.
+- Un propriétaire dont le lot touche le périmètre urbain se demande si une exclusion est possible.
+
+Une demande d'exclusion présentée par un autre demandeur qu'une MRC ou une communauté est irrecevable. Un propriétaire a deux voies : demander à sa MRC de présenter une demande d'exclusion, ou déposer lui-même une demande d'autorisation pour une [utilisation à une fin autre que l'agriculture](utilisation-non-agricole.qmd).
+
+## Ce que la Commission examine
+
+L'article 62 de la LPTAA énumère 14 éléments sur lesquels la Commission doit se baser et 4 autres éléments dont elle peut tenir compte. Le premier est le potentiel agricole du lot et des lots avoisinants. Pour une exclusion, la Commission regarde le potentiel agricole du secteur visé et l'effet de son retrait sur l'agriculture qui l'entoure.
+
+En plus des éléments de l'article 62, la Commission doit se baser sur l'existence d'un espace approprié disponible ailleurs sur le territoire (de la MRC ou de la municipalité locale, selon le cas) et hors de la zone agricole (article 65.1). Depuis la *Loi visant à assurer la pérennité du territoire agricole et sa vitalité* (projet de loi 86, 2025), l'article 62 parle de « l'effet sur le développement durable du territoire » et compte aussi « le dynamisme du territoire agricole ». La Commission retient les éléments pertinents selon chaque dossier.
+
+## Le parcours d'une demande
+
+1. **Préparation par la MRC ou la communauté.** La demande est préparée selon le guide d'élaboration publié par la Commission. Pour être recevable, elle doit être accompagnée d'un avis de conformité au schéma d'aménagement (ou au plan métropolitain d'aménagement et de développement). La CPTAQ invite les MRC et les communautés à communiquer d'abord avec l'analyste de leur région.
+2. **Dépôt à la Commission.** La MRC ou la communauté expédie la demande à la Commission. Elle peut le faire elle-même ou par un mandataire.
+3. **Avis à la municipalité locale et à l'UPA.** La Commission avise la municipalité locale concernée et l'Union des producteurs agricoles (UPA). La municipalité locale a 60 jours pour transmettre les renseignements exigés et sa recommandation. L'UPA peut aussi faire une recommandation dans ce délai.
+4. **Analyse.** La Commission analyse la demande à la lumière des articles 62 et 65.1.
+5. **Orientation préliminaire.** Avant de rendre une décision défavorable ou assortie de conditions, la Commission transmet un compte rendu de la demande et son orientation préliminaire.
+6. **Observations écrites ou rencontre.** Le demandeur dispose alors de 30 jours pour présenter des observations écrites ou demander une rencontre.
+7. **Décision.** La Commission rend sa décision.
+
+Le délai de traitement de 4 à 6 mois annoncé par la CPTAQ vise les demandes d'autorisation. Pour une exclusion, renseignez-vous auprès de la Commission.
+
+## Les documents à rassembler
+
+Pour une demande d'autorisation, les documents de base sont les suivants :
+
+- Le titre de propriété complet et signé. Une offre ou une promesse d'achat n'est pas un titre de propriété.
+- Un plan de localisation à l'échelle, daté et signé, qui montre le secteur visé.
+- Le formulaire de demande de la Commission.
+- Les frais exigés par la Commission.
+
+Une demande d'exclusion suit le guide d'élaboration propre à ce type de demande et exige l'avis de conformité au schéma d'aménagement. La liste complète des documents doit être confirmée auprès de la Commission avant le dépôt.
+
+## Comment je peux vous aider
+
+**Mandataire de dossier.** Je prépare la demande, je la dépose à la Commission et je la suis jusqu'à la décision, pour le compte de la MRC ou de la communauté. Je suis le point de contact de la Commission pendant le traitement et je prépare les observations écrites ou la rencontre après l'orientation préliminaire, au besoin. La planification de l'aménagement, l'avis de conformité au schéma et la recherche d'espaces appropriés hors de la zone agricole relèvent de l'urbaniste ou de la MRC : je travaille avec eux au besoin.
+
+**Diagnostic de potentiel agricole.** Je rédige et signe, à titre d'agronome, un document qui décrit le potentiel agricole du secteur visé et des lots avoisinants. Le diagnostic est préparé pour la demande précise et peut être joint au dossier. Il peut aussi aider une MRC ou une municipalité à documenter un secteur avant de décider de présenter une demande.
+
+La décision appartient à la Commission. Aucun accompagnement ne peut en garantir l'issue.
+
+## Cas type (composite)
+
+*Exemple composite, construit à partir de situations fréquentes. Il ne décrit aucun dossier réel.*
+
+Une municipalité de Marguerite-D'Youville étudie l'agrandissement de son périmètre d'urbanisation sur quelques lots en zone agricole, en bordure d'un quartier existant. Comme seule la MRC peut présenter une demande d'exclusion, la municipalité en discute d'abord avec elle. Avant de décider, la MRC veut connaître le potentiel agricole du secteur et des lots avoisinants. Un diagnostic de potentiel agricole décrit les sols, l'utilisation actuelle et la situation des lots par rapport aux exploitations voisines.
+
+## Questions fréquentes
+
+**Quelle différence entre une exclusion et une autorisation?**
+Une autorisation permet un usage précis sur un lot qui reste en zone agricole. Une exclusion retire le lot ou le secteur de la zone agricole.
+
+**Un propriétaire peut-il demander l'exclusion de son lot?**
+Non. Seules une MRC ou une communauté peuvent présenter une demande d'exclusion. Un propriétaire peut demander à sa MRC de la présenter, ou déposer une demande d'autorisation pour une utilisation à une fin autre que l'agriculture.
+
+**Et une municipalité locale?**
+Elle ne peut pas présenter la demande elle-même : elle doit passer par sa MRC. Elle donne ensuite sa recommandation à la Commission dans les 60 jours suivant l'avis de celle-ci.
+
+**Quels documents faut-il joindre?**
+La Commission publie un guide d'élaboration propre aux demandes d'exclusion. La demande doit être accompagnée d'un avis de conformité au schéma d'aménagement. Confirmez la liste complète auprès de la Commission.
+
+## Limites
+
+Cette page donne une vue d'ensemble de l'exclusion. Elle ne reprend pas le contenu du guide d'élaboration de la Commission ni les règles transitoires liées à la révision des schémas d'aménagement. Elle ne traite pas de la planification de l'aménagement, qui relève de la municipalité et de la MRC. L'analyse de la demande et la décision appartiennent à la Commission, et aucun délai n'est garanti. Cette page ne remplace pas un avis juridique.
+
+## Sources
+
+- *Loi sur la protection du territoire et des activités agricoles* (RLRQ, c. P-41.1), [LégisQuébec](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1), texte à jour au 15 octobre 2026.
+- Commission de protection du territoire agricole du Québec, [Demande d'exclusion](https://www.cptaq.gouv.qc.ca/autorisation/demande-dexclusion-ou-a-portee-collective/demande-dexclusion) et [guide d'élaboration d'une demande d'exclusion](https://www.cptaq.gouv.qc.ca/fileadmin/la-commission/publications/instances-municipales/guide-exclusion-zone-agricole.pdf) (PDF).
+- Commission de protection du territoire agricole du Québec, [Transmettre les documents requis](https://www.cptaq.gouv.qc.ca/autorisation/demandes-dautorisation-en-vertu-de-la-lptaa/comment-faire-une-demande-dautorisation/transmettre-les-documents-requis), [Processus de traitement](https://www.cptaq.gouv.qc.ca/autorisation/demandes-dautorisation-en-vertu-de-la-lptaa/processus-de-traitement) et [schéma de cheminement d'une demande](https://www.cptaq.gouv.qc.ca/fileadmin/autorisation/schema-cheminement-demande-lptaa.pdf) (PDF).
+- Commission de protection du territoire agricole du Québec, [Projet de loi 86](https://www.cptaq.gouv.qc.ca/pl86).
+- Québec.ca, [Régime d'autorisation propre à la zone agricole](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/enjeux/regime-autorisation-zone-agricole).
+- Pages consultées le 21 décembre 2026.
+
+------------------------------------------------------------------------
+
+**Vous évaluez une demande d'exclusion?** Décrivez-moi le secteur visé et l'étape du projet. Je vous réponds avec les prochaines étapes.
+
+[Écrivez-moi](/fr/contact.html){.btn .btn-primary}
